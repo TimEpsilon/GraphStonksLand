@@ -1049,5 +1049,11 @@
   ],
   "#dustydecorations:cushions" : [
     "#dustydecorations:cushions"
+  ],
+  "#supplementaries:copper_sconce" : [
+    "supplementaries:copper_sconce",
+    "supplementaries:exposed_copper_sconce",
+    "supplementaries:oxidized_copper_sconce",
+    "supplementaries:weathered_copper_sconce"
   ]
 }

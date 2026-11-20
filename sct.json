@@ -1845,6 +1845,18 @@
         "supplementaries:candle_holder_gray": {
             "SCT": 27.0
         },
+        "supplementaries:copper_sconce": {
+            "SCT": 0.439
+        },
+        "supplementaries:exposed_copper_sconce": {
+            "SCT": 0.439
+        },
+        "supplementaries:oxidized_copper_sconce": {
+            "SCT": 0.439
+        },
+        "supplementaries:weathered_copper_sconce": {
+            "SCT": 0.439
+        },
         "#supplementaries:flags": {
             "SCT": 24.188
         },
@@ -2118,170 +2130,125 @@
         "ancient_remnants:research_scrap": {
             "SCT": 300.0
         },
-        "better_weaponry:amethyst_armor_boots": {
-            "SCT": 14.284
+        "better_weaponry:andesite_alloy_battleaxe": {
+            "SCT": 3.188
         },
-        "better_weaponry:amethyst_armor_chestplate": {
-            "SCT": 28.568
+        "better_weaponry:andesite_alloy_bow": {
+            "SCT": 4.968
         },
-        "better_weaponry:amethyst_armor_helmet": {
-            "SCT": 17.855
+        "better_weaponry:andesite_alloy_broadsword": {
+            "SCT": 2.812
         },
-        "better_weaponry:amethyst_armor_leggings": {
-            "SCT": 24.997
+        "better_weaponry:andesite_alloy_chakram": {
+            "SCT": 2.624
         },
-        "better_weaponry:amethyst_axe": {
-            "SCT": 11.089
+        "better_weaponry:andesite_alloy_claymore": {
+            "SCT": 2.812
         },
-        "better_weaponry:amethyst_battleaxe": {
-            "SCT": 18.231
+        "better_weaponry:andesite_alloy_crossbow": {
+            "SCT": 13.25
         },
-        "better_weaponry:amethyst_broadsword": {
-            "SCT": 21.614
+        "better_weaponry:andesite_alloy_dagger": {
+            "SCT": 0.844
         },
-        "better_weaponry:amethyst_chakram": {
-            "SCT": 14.472
+        "better_weaponry:andesite_alloy_glaive": {
+            "SCT": 1.688
         },
-        "better_weaponry:amethyst_claymore": {
-            "SCT": 14.472
+        "better_weaponry:andesite_alloy_hammer": {
+            "SCT": 3.656
         },
-        "better_weaponry:amethyst_cutlass": {
-            "SCT": 7.894
+        "better_weaponry:andesite_alloy_katana": {
+            "SCT": 1.5
         },
-        "better_weaponry:amethyst_dagger": {
-            "SCT": 3.759
+        "better_weaponry:andesite_alloy_rapier": {
+            "SCT": 1.5
         },
-        "better_weaponry:amethyst_glaive": {
-            "SCT": 7.518
+        "better_weaponry:andesite_alloy_sai": {
+            "SCT": 2.156
         },
-        "better_weaponry:amethyst_hammer": {
-            "SCT": 21.614
+        "better_weaponry:andesite_alloy_scythe": {
+            "SCT": 2.344
         },
-        "better_weaponry:amethyst_hoe": {
-            "SCT": 7.518
+        "better_weaponry:andesite_alloy_shield": {
+            "SCT": 2.906
         },
-        "better_weaponry:amethyst_katana": {
-            "SCT": 7.33
+        "better_weaponry:andesite_alloy_shuriken": {
+            "SCT": 2.812
         },
-        "better_weaponry:amethyst_pickaxe": {
-            "SCT": 11.089
+        "better_weaponry:andesite_alloy_sickle": {
+            "SCT": 2.156
         },
-        "better_weaponry:amethyst_rapier": {
-            "SCT": 7.518
+        "better_weaponry:andesite_alloy_spear": {
+            "SCT": 1.032
         },
-        "better_weaponry:amethyst_sai": {
-            "SCT": 7.706
+        "better_weaponry:brass_battleaxe": {
+            "SCT": 12.552
         },
-        "better_weaponry:amethyst_scythe": {
-            "SCT": 14.66
+        "better_weaponry:brass_bow": {
+            "SCT": 11.991
         },
-        "better_weaponry:amethyst_shield": {
-            "SCT": 5.821
+        "better_weaponry:brass_broadsword": {
+            "SCT": 12.176
         },
-        "better_weaponry:amethyst_shovel": {
-            "SCT": 3.947
+        "better_weaponry:brass_chakram": {
+            "SCT": 11.988
         },
-        "better_weaponry:amethyst_shuriken": {
-            "SCT": 14.284
+        "better_weaponry:brass_claymore": {
+            "SCT": 12.176
         },
-        "better_weaponry:amethyst_sickle": {
-            "SCT": 7.33
+        "better_weaponry:brass_crossbow": {
+            "SCT": 20.273
         },
-        "better_weaponry:amethyst_spear": {
-            "SCT": 3.947
+        "better_weaponry:brass_dagger": {
+            "SCT": 3.185
         },
-        "better_weaponry:amethyst_sword": {
-            "SCT": 7.33
+        "better_weaponry:brass_glaive": {
+            "SCT": 6.37
         },
-        "better_weaponry:copper_armor_boots": {
-            "SCT": 3.996
+        "better_weaponry:brass_hammer": {
+            "SCT": 15.361
         },
-        "better_weaponry:copper_armor_chestplate": {
-            "SCT": 7.992
-        },
-        "better_weaponry:copper_armor_helmet": {
-            "SCT": 4.995
-        },
-        "better_weaponry:copper_armor_leggings": {
-            "SCT": 6.993
-        },
-        "better_weaponry:copper_axe": {
-            "SCT": 3.373
-        },
-        "better_weaponry:copper_battleaxe": {
-            "SCT": 5.371
-        },
-        "better_weaponry:copper_broadsword": {
+        "better_weaponry:brass_katana": {
             "SCT": 6.182
         },
-        "better_weaponry:copper_chakram": {
-            "SCT": 4.184
-        },
-        "better_weaponry:copper_claymore": {
-            "SCT": 4.184
-        },
-        "better_weaponry:copper_cutlass": {
-            "SCT": 2.75
-        },
-        "better_weaponry:copper_dagger": {
-            "SCT": 1.187
-        },
-        "better_weaponry:copper_glaive": {
-            "SCT": 2.374
-        },
-        "better_weaponry:copper_hammer": {
+        "better_weaponry:brass_rapier": {
             "SCT": 6.182
         },
-        "better_weaponry:copper_hoe": {
-            "SCT": 2.374
+        "better_weaponry:brass_sai": {
+            "SCT": 9.179
         },
-        "better_weaponry:copper_katana": {
-            "SCT": 2.186
+        "better_weaponry:brass_scythe": {
+            "SCT": 9.367
         },
-        "better_weaponry:copper_pickaxe": {
+        "better_weaponry:brass_shield": {
+            "SCT": 5.247
+        },
+        "better_weaponry:brass_shuriken": {
+            "SCT": 12.176
+        },
+        "better_weaponry:brass_sickle": {
+            "SCT": 9.179
+        },
+        "better_weaponry:brass_spear": {
             "SCT": 3.373
-        },
-        "better_weaponry:copper_rapier": {
-            "SCT": 2.374
-        },
-        "better_weaponry:copper_sai": {
-            "SCT": 2.562
-        },
-        "better_weaponry:copper_scythe": {
-            "SCT": 4.372
-        },
-        "better_weaponry:copper_shield": {
-            "SCT": 3.249
-        },
-        "better_weaponry:copper_shovel": {
-            "SCT": 1.375
-        },
-        "better_weaponry:copper_shuriken": {
-            "SCT": 3.996
-        },
-        "better_weaponry:copper_sickle": {
-            "SCT": 2.186
-        },
-        "better_weaponry:copper_spear": {
-            "SCT": 1.375
-        },
-        "better_weaponry:copper_sword": {
-            "SCT": 2.186
         },
         "better_weaponry:diamond_battleaxe": {
-            "SCT": 200.376
+            "SCT": 160.564
+        },
+        "better_weaponry:diamond_bow": {
+            "SCT": 123.0
         },
         "better_weaponry:diamond_broadsword": {
-            "SCT": 240.188
+            "SCT": 160.188
         },
         "better_weaponry:diamond_chakram": {
-            "SCT": 160.188
+            "SCT": 160.0
         },
         "better_weaponry:diamond_claymore": {
             "SCT": 160.188
         },
-        "better_weaponry:diamond_cutlass": {
-            "SCT": 80.752
+        "better_weaponry:diamond_crossbow": {
+            "SCT": 131.282
         },
         "better_weaponry:diamond_dagger": {
             "SCT": 40.188
@@ -2290,121 +2257,49 @@
             "SCT": 80.376
         },
         "better_weaponry:diamond_hammer": {
-            "SCT": 240.188
+            "SCT": 200.376
         },
         "better_weaponry:diamond_katana": {
             "SCT": 80.188
         },
         "better_weaponry:diamond_rapier": {
-            "SCT": 80.376
+            "SCT": 80.188
         },
         "better_weaponry:diamond_sai": {
-            "SCT": 80.564
+            "SCT": 120.188
         },
         "better_weaponry:diamond_scythe": {
-            "SCT": 160.376
+            "SCT": 120.376
         },
         "better_weaponry:diamond_shield": {
             "SCT": 42.25
         },
         "better_weaponry:diamond_shuriken": {
-            "SCT": 160.0
+            "SCT": 160.188
         },
         "better_weaponry:diamond_sickle": {
-            "SCT": 80.188
+            "SCT": 120.188
         },
         "better_weaponry:diamond_spear": {
             "SCT": 40.376
         },
-        "better_weaponry:emerald_armor_boots": {
-            "SCT": 80.0
-        },
-        "better_weaponry:emerald_armor_chestplate": {
-            "SCT": 160.0
-        },
-        "better_weaponry:emerald_armor_helmet": {
-            "SCT": 100.0
-        },
-        "better_weaponry:emerald_armor_leggings": {
-            "SCT": 140.0
-        },
-        "better_weaponry:emerald_axe": {
-            "SCT": 60.376
-        },
-        "better_weaponry:emerald_battleaxe": {
-            "SCT": 100.376
-        },
-        "better_weaponry:emerald_broadsword": {
-            "SCT": 120.188
-        },
-        "better_weaponry:emerald_chakram": {
-            "SCT": 80.188
-        },
-        "better_weaponry:emerald_claymore": {
-            "SCT": 80.188
-        },
-        "better_weaponry:emerald_cutlass": {
-            "SCT": 40.752
-        },
-        "better_weaponry:emerald_dagger": {
-            "SCT": 20.188
-        },
-        "better_weaponry:emerald_glaive": {
-            "SCT": 40.376
-        },
-        "better_weaponry:emerald_hammer": {
-            "SCT": 120.188
-        },
-        "better_weaponry:emerald_hoe": {
-            "SCT": 40.376
-        },
-        "better_weaponry:emerald_katana": {
-            "SCT": 40.188
-        },
-        "better_weaponry:emerald_pickaxe": {
-            "SCT": 60.376
-        },
-        "better_weaponry:emerald_rapier": {
-            "SCT": 40.376
-        },
-        "better_weaponry:emerald_sai": {
-            "SCT": 40.564
-        },
-        "better_weaponry:emerald_scythe": {
-            "SCT": 80.376
-        },
-        "better_weaponry:emerald_shield": {
-            "SCT": 22.25
-        },
-        "better_weaponry:emerald_shovel": {
-            "SCT": 20.376
-        },
-        "better_weaponry:emerald_shuriken": {
-            "SCT": 80.0
-        },
-        "better_weaponry:emerald_sickle": {
-            "SCT": 40.188
-        },
-        "better_weaponry:emerald_spear": {
-            "SCT": 20.376
-        },
-        "better_weaponry:emerald_sword": {
-            "SCT": 40.188
-        },
         "better_weaponry:golden_battleaxe": {
-            "SCT": 45.376
+            "SCT": 36.564
+        },
+        "better_weaponry:golden_bow": {
+            "SCT": 30.0
         },
         "better_weaponry:golden_broadsword": {
-            "SCT": 54.188
+            "SCT": 36.188
         },
         "better_weaponry:golden_chakram": {
-            "SCT": 36.188
+            "SCT": 36.0
         },
         "better_weaponry:golden_claymore": {
             "SCT": 36.188
         },
-        "better_weaponry:golden_cutlass": {
-            "SCT": 18.752
+        "better_weaponry:golden_crossbow": {
+            "SCT": 38.282
         },
         "better_weaponry:golden_dagger": {
             "SCT": 9.188
@@ -2413,46 +2308,49 @@
             "SCT": 18.376
         },
         "better_weaponry:golden_hammer": {
-            "SCT": 54.188
+            "SCT": 45.376
         },
         "better_weaponry:golden_katana": {
             "SCT": 18.188
         },
         "better_weaponry:golden_rapier": {
-            "SCT": 18.376
+            "SCT": 18.188
         },
         "better_weaponry:golden_sai": {
-            "SCT": 18.564
+            "SCT": 27.188
         },
         "better_weaponry:golden_scythe": {
-            "SCT": 36.376
+            "SCT": 27.376
         },
         "better_weaponry:golden_shield": {
             "SCT": 11.25
         },
         "better_weaponry:golden_shuriken": {
-            "SCT": 36.0
+            "SCT": 36.188
         },
         "better_weaponry:golden_sickle": {
-            "SCT": 18.188
+            "SCT": 27.188
         },
         "better_weaponry:golden_spear": {
             "SCT": 9.376
         },
         "better_weaponry:iron_battleaxe": {
-            "SCT": 30.376
+            "SCT": 24.564
+        },
+        "better_weaponry:iron_bow": {
+            "SCT": 21.0
         },
         "better_weaponry:iron_broadsword": {
-            "SCT": 36.188
+            "SCT": 24.188
         },
         "better_weaponry:iron_chakram": {
-            "SCT": 24.188
+            "SCT": 24.0
         },
         "better_weaponry:iron_claymore": {
             "SCT": 24.188
         },
-        "better_weaponry:iron_cutlass": {
-            "SCT": 12.752
+        "better_weaponry:iron_crossbow": {
+            "SCT": 29.282
         },
         "better_weaponry:iron_dagger": {
             "SCT": 6.188
@@ -2461,46 +2359,49 @@
             "SCT": 12.376
         },
         "better_weaponry:iron_hammer": {
-            "SCT": 36.188
+            "SCT": 30.376
         },
         "better_weaponry:iron_katana": {
             "SCT": 12.188
         },
         "better_weaponry:iron_rapier": {
-            "SCT": 12.376
+            "SCT": 12.188
         },
         "better_weaponry:iron_sai": {
-            "SCT": 12.564
+            "SCT": 18.188
         },
         "better_weaponry:iron_scythe": {
-            "SCT": 24.376
+            "SCT": 18.376
         },
         "better_weaponry:iron_shield": {
             "SCT": 8.25
         },
         "better_weaponry:iron_shuriken": {
-            "SCT": 24.0
+            "SCT": 24.188
         },
         "better_weaponry:iron_sickle": {
-            "SCT": 12.188
+            "SCT": 18.188
         },
         "better_weaponry:iron_spear": {
             "SCT": 6.376
         },
         "better_weaponry:netherite_battleaxe": {
-            "SCT": 1236.476
+            "SCT": 1196.664
+        },
+        "better_weaponry:netherite_bow": {
+            "SCT": 1159.1
         },
         "better_weaponry:netherite_broadsword": {
-            "SCT": 1276.288
+            "SCT": 1196.288
         },
         "better_weaponry:netherite_chakram": {
-            "SCT": 1196.288
+            "SCT": 1196.1
         },
         "better_weaponry:netherite_claymore": {
             "SCT": 1196.288
         },
-        "better_weaponry:netherite_cutlass": {
-            "SCT": 1116.852
+        "better_weaponry:netherite_crossbow": {
+            "SCT": 1167.382
         },
         "better_weaponry:netherite_dagger": {
             "SCT": 1076.288
@@ -2509,46 +2410,49 @@
             "SCT": 1116.476
         },
         "better_weaponry:netherite_hammer": {
-            "SCT": 1276.288
+            "SCT": 1236.476
         },
         "better_weaponry:netherite_katana": {
             "SCT": 1116.288
         },
         "better_weaponry:netherite_rapier": {
-            "SCT": 1116.476
+            "SCT": 1116.288
         },
         "better_weaponry:netherite_sai": {
-            "SCT": 1116.664
+            "SCT": 1156.288
         },
         "better_weaponry:netherite_scythe": {
-            "SCT": 1196.476
+            "SCT": 1156.476
         },
         "better_weaponry:netherite_shield": {
             "SCT": 1078.35
         },
         "better_weaponry:netherite_shuriken": {
-            "SCT": 1196.1
+            "SCT": 1196.288
         },
         "better_weaponry:netherite_sickle": {
-            "SCT": 1116.288
+            "SCT": 1156.288
         },
         "better_weaponry:netherite_spear": {
             "SCT": 1076.476
         },
         "better_weaponry:stone_battleaxe": {
-            "SCT": 0.876
+            "SCT": 0.964
+        },
+        "better_weaponry:stone_bow": {
+            "SCT": 3.3
         },
         "better_weaponry:stone_broadsword": {
-            "SCT": 0.788
+            "SCT": 0.588
         },
         "better_weaponry:stone_chakram": {
-            "SCT": 0.588
+            "SCT": 0.4
         },
         "better_weaponry:stone_claymore": {
             "SCT": 0.588
         },
-        "better_weaponry:stone_cutlass": {
-            "SCT": 0.952
+        "better_weaponry:stone_crossbow": {
+            "SCT": 11.582
         },
         "better_weaponry:stone_dagger": {
             "SCT": 0.288
@@ -2557,46 +2461,49 @@
             "SCT": 0.576
         },
         "better_weaponry:stone_hammer": {
-            "SCT": 0.788
+            "SCT": 0.876
         },
         "better_weaponry:stone_katana": {
             "SCT": 0.388
         },
         "better_weaponry:stone_rapier": {
-            "SCT": 0.576
+            "SCT": 0.388
         },
         "better_weaponry:stone_sai": {
-            "SCT": 0.764
+            "SCT": 0.488
         },
         "better_weaponry:stone_scythe": {
-            "SCT": 0.776
+            "SCT": 0.676
         },
         "better_weaponry:stone_shield": {
             "SCT": 2.35
         },
         "better_weaponry:stone_shuriken": {
-            "SCT": 0.4
+            "SCT": 0.588
         },
         "better_weaponry:stone_sickle": {
-            "SCT": 0.388
+            "SCT": 0.488
         },
         "better_weaponry:stone_spear": {
             "SCT": 0.476
         },
         "better_weaponry:wooden_battleaxe": {
-            "SCT": 2.251
+            "SCT": 2.064
+        },
+        "better_weaponry:wooden_bow": {
+            "SCT": 3.564
         },
         "better_weaponry:wooden_broadsword": {
-            "SCT": 2.438
+            "SCT": 1.688
         },
         "better_weaponry:wooden_chakram": {
-            "SCT": 1.688
+            "SCT": 1.5
         },
         "better_weaponry:wooden_claymore": {
             "SCT": 1.688
         },
-        "better_weaponry:wooden_cutlass": {
-            "SCT": 1.502
+        "better_weaponry:wooden_crossbow": {
+            "SCT": 5.946
         },
         "better_weaponry:wooden_dagger": {
             "SCT": 0.563
@@ -2605,28 +2512,28 @@
             "SCT": 1.126
         },
         "better_weaponry:wooden_hammer": {
-            "SCT": 2.438
+            "SCT": 2.251
         },
         "better_weaponry:wooden_katana": {
             "SCT": 0.938
         },
         "better_weaponry:wooden_rapier": {
-            "SCT": 1.126
+            "SCT": 0.938
         },
         "better_weaponry:wooden_sai": {
-            "SCT": 1.314
+            "SCT": 1.313
         },
         "better_weaponry:wooden_scythe": {
-            "SCT": 1.876
+            "SCT": 1.501
         },
         "better_weaponry:wooden_shield": {
             "SCT": 2.625
         },
         "better_weaponry:wooden_shuriken": {
-            "SCT": 1.5
+            "SCT": 1.688
         },
         "better_weaponry:wooden_sickle": {
-            "SCT": 0.938
+            "SCT": 1.313
         },
         "better_weaponry:wooden_spear": {
             "SCT": 0.751
@@ -8083,7 +7990,7 @@
             "SCT": 0.764
         },
         "create:schematicannon": {
-            "SCT": 125.464
+            "SCT": 125.2
         },
         "create:scorchia_pillar": {
             "SCT": 0.1
@@ -11277,6 +11184,273 @@
         "dustydecorations:yellow_wool_awning": {
             "SCT": 8.189
         },
+        "eclipse_arcana:atomic_ring": {
+            "SCT": 24.669
+        },
+        "eclipse_arcana:atomic_rune": {
+            "SCT": 49.172
+        },
+        "eclipse_arcana:atomic_spell_book": {
+            "SCT": 98.676
+        },
+        "eclipse_arcana:card_ring": {
+            "SCT": 34.71
+        },
+        "eclipse_arcana:card_rune": {
+            "SCT": 57.5
+        },
+        "eclipse_arcana:card_spell_book": {
+            "SCT": 102.84
+        },
+        "eclipse_arcana:cardmaster_boots": {
+            "SCT": 143.0
+        },
+        "eclipse_arcana:cardmaster_chestplate": {
+            "SCT": 155.5
+        },
+        "eclipse_arcana:cardmaster_helmet": {
+            "SCT": 113.5
+        },
+        "eclipse_arcana:cardmaster_leggings": {
+            "SCT": 141.5
+        },
+        "eclipse_arcana:chrono_ring": {
+            "SCT": 56.31
+        },
+        "eclipse_arcana:chrono_rune": {
+            "SCT": 230.3
+        },
+        "eclipse_arcana:chrono_spell_book": {
+            "SCT": 189.24
+        },
+        "eclipse_arcana:chronomancer_boots": {
+            "SCT": 488.6
+        },
+        "eclipse_arcana:chronomancer_chestplate": {
+            "SCT": 328.3
+        },
+        "eclipse_arcana:chronomancer_helmet": {
+            "SCT": 286.3
+        },
+        "eclipse_arcana:chronomancer_leggings": {
+            "SCT": 314.3
+        },
+        "eclipse_arcana:clockhand_rapier": {
+            "SCT": 633.388
+        },
+        "eclipse_arcana:containment_boots": {
+            "SCT": 126.344
+        },
+        "eclipse_arcana:containment_chestplate": {
+            "SCT": 147.172
+        },
+        "eclipse_arcana:containment_helmet": {
+            "SCT": 105.172
+        },
+        "eclipse_arcana:containment_leggings": {
+            "SCT": 133.172
+        },
+        "eclipse_arcana:convergence_prism": {
+            "SCT": 56.634
+        },
+        "eclipse_arcana:crescent_saber": {
+            "SCT": 395.388
+        },
+        "eclipse_arcana:crystal_ring": {
+            "SCT": 44.996
+        },
+        "eclipse_arcana:crystal_rune": {
+            "SCT": 139.788
+        },
+        "eclipse_arcana:crystal_spell_book": {
+            "SCT": 143.984
+        },
+        "eclipse_arcana:dealers_edge": {
+            "SCT": 201.388
+        },
+        "eclipse_arcana:dream_ring": {
+            "SCT": 42.26
+        },
+        "eclipse_arcana:dream_rune": {
+            "SCT": 117.9
+        },
+        "eclipse_arcana:dream_spell_book": {
+            "SCT": 133.04
+        },
+        "eclipse_arcana:dreamdust": {
+            "SCT": 9.1
+        },
+        "eclipse_arcana:dreamweaver_boots": {
+            "SCT": 263.8
+        },
+        "eclipse_arcana:dreamweaver_chestplate": {
+            "SCT": 215.9
+        },
+        "eclipse_arcana:dreamweaver_helmet": {
+            "SCT": 173.9
+        },
+        "eclipse_arcana:dreamweaver_leggings": {
+            "SCT": 201.9
+        },
+        "eclipse_arcana:enchanted_deck": {
+            "SCT": 1.55
+        },
+        "eclipse_arcana:geodebreaker": {
+            "SCT": 447.296
+        },
+        "eclipse_arcana:grimoire": {
+            "SCT": 20.191
+        },
+        "eclipse_arcana:hollow_star_staff": {
+            "SCT": 367.907
+        },
+        "eclipse_arcana:lunar_ring": {
+            "SCT": 44.41
+        },
+        "eclipse_arcana:lunar_rune": {
+            "SCT": 135.1
+        },
+        "eclipse_arcana:lunar_spell_book": {
+            "SCT": 141.64
+        },
+        "eclipse_arcana:moonseer_boots": {
+            "SCT": 298.2
+        },
+        "eclipse_arcana:moonseer_chestplate": {
+            "SCT": 233.1
+        },
+        "eclipse_arcana:moonseer_helmet": {
+            "SCT": 191.1
+        },
+        "eclipse_arcana:moonseer_leggings": {
+            "SCT": 219.1
+        },
+        "eclipse_arcana:moonspire_staff": {
+            "SCT": 311.45
+        },
+        "eclipse_arcana:moonstone": {
+            "SCT": 11.25
+        },
+        "eclipse_arcana:nucleus_glaive": {
+            "SCT": 180.568
+        },
+        "eclipse_arcana:orbital_staff": {
+            "SCT": 128.853
+        },
+        "eclipse_arcana:pendulum_staff": {
+            "SCT": 513.75
+        },
+        "eclipse_arcana:prism_scepter": {
+            "SCT": 321.412
+        },
+        "eclipse_arcana:prism_shard": {
+            "SCT": 11.836
+        },
+        "eclipse_arcana:prismguard_boots": {
+            "SCT": 307.576
+        },
+        "eclipse_arcana:prismguard_chestplate": {
+            "SCT": 237.788
+        },
+        "eclipse_arcana:prismguard_helmet": {
+            "SCT": 195.788
+        },
+        "eclipse_arcana:prismguard_leggings": {
+            "SCT": 223.788
+        },
+        "eclipse_arcana:riftcleaver": {
+            "SCT": 461.808
+        },
+        "eclipse_arcana:sandmans_sickle": {
+            "SCT": 352.576
+        },
+        "eclipse_arcana:soul_essence": {
+            "SCT": 30.15
+        },
+        "eclipse_arcana:soul_ring": {
+            "SCT": 63.31
+        },
+        "eclipse_arcana:soul_rune": {
+            "SCT": 286.3
+        },
+        "eclipse_arcana:soul_spell_book": {
+            "SCT": 217.24
+        },
+        "eclipse_arcana:soul_vessel": {
+            "SCT": 99.55
+        },
+        "eclipse_arcana:soulbinder_boots": {
+            "SCT": 600.6
+        },
+        "eclipse_arcana:soulbinder_chestplate": {
+            "SCT": 384.3
+        },
+        "eclipse_arcana:soulbinder_helmet": {
+            "SCT": 342.3
+        },
+        "eclipse_arcana:soulbinder_leggings": {
+            "SCT": 370.3
+        },
+        "eclipse_arcana:soulreaper": {
+            "SCT": 773.576
+        },
+        "eclipse_arcana:temporal_sand": {
+            "SCT": 23.15
+        },
+        "eclipse_arcana:tidal_pearl": {
+            "SCT": 5.5
+        },
+        "eclipse_arcana:tidebreaker": {
+            "SCT": 280.388
+        },
+        "eclipse_arcana:tidecaller_boots": {
+            "SCT": 206.2
+        },
+        "eclipse_arcana:tidecaller_chestplate": {
+            "SCT": 187.1
+        },
+        "eclipse_arcana:tidecaller_helmet": {
+            "SCT": 145.1
+        },
+        "eclipse_arcana:tidecaller_leggings": {
+            "SCT": 173.1
+        },
+        "eclipse_arcana:unstable_isotope": {
+            "SCT": 0.509
+        },
+        "eclipse_arcana:void_ring": {
+            "SCT": 47.731
+        },
+        "eclipse_arcana:void_rune": {
+            "SCT": 161.668
+        },
+        "eclipse_arcana:void_shard": {
+            "SCT": 14.571
+        },
+        "eclipse_arcana:void_spell_book": {
+            "SCT": 154.924
+        },
+        "eclipse_arcana:voidwalker_boots": {
+            "SCT": 351.336
+        },
+        "eclipse_arcana:voidwalker_chestplate": {
+            "SCT": 259.668
+        },
+        "eclipse_arcana:voidwalker_helmet": {
+            "SCT": 217.668
+        },
+        "eclipse_arcana:voidwalker_leggings": {
+            "SCT": 245.668
+        },
+        "eclipse_arcana:water_ring": {
+            "SCT": 38.66
+        },
+        "eclipse_arcana:water_rune": {
+            "SCT": 89.1
+        },
+        "eclipse_arcana:water_spell_book": {
+            "SCT": 118.64
+        },
         "exposure:aged_photograph": {
             "SCT": 2.287
         },
@@ -12906,12 +13080,6 @@
         "hazentouvelib:cosmic_upgrade_orb": {
             "SCT": 6232.05
         },
-        "hazentouvelib:crude_metal": {
-            "SCT": 19.5
-        },
-        "hazentouvelib:crude_metal_block": {
-            "SCT": 175.5
-        },
         "hazentouvelib:radiance_rune": {
             "SCT": 47.7
         },
@@ -12924,15 +13092,6 @@
         "hazentouvelib:shadow_upgrade_orb": {
             "SCT": 1432.05
         },
-        "hazentouvelib:steel_block": {
-            "SCT": 175.5
-        },
-        "hazentouvelib:steel_ingot": {
-            "SCT": 19.5
-        },
-        "hazentouvelib:steel_nugget": {
-            "SCT": 2.167
-        },
         "heartstone:heart_banner_pattern": {
             "SCT": 1207.242
         },
@@ -12944,6 +13103,27 @@
         },
         "irons_lib:transmog_table": {
             "SCT": 22.5
+        },
+        "irons_restrictions:common_upgrade": {
+            "SCT": 125.65
+        },
+        "irons_restrictions:epic_upgrade": {
+            "SCT": 672.65
+        },
+        "irons_restrictions:fragment": {
+            "SCT": 30.0
+        },
+        "irons_restrictions:legendary_upgrade": {
+            "SCT": 1383.65
+        },
+        "irons_restrictions:manuscript": {
+            "SCT": 120.0
+        },
+        "irons_restrictions:rare_upgrade": {
+            "SCT": 317.65
+        },
+        "irons_restrictions:uncommon_upgrade": {
+            "SCT": 168.65
         },
         "irons_spellbooks:affinity_ring": {
             "SCT": 19.111
@@ -12988,7 +13168,7 @@
             "SCT": 12.946
         },
         "irons_spellbooks:autoloader_crossbow": {
-            "SCT": 42.986
+            "SCT": 37.086
         },
         "irons_spellbooks:blank_rune": {
             "SCT": 45.1
@@ -13968,9 +14148,6 @@
         "minecraft:bookshelf": {
             "SCT": 15.15
         },
-        "minecraft:bow": {
-            "SCT": 3.564
-        },
         "minecraft:bowl": {
             "SCT": 0.281
         },
@@ -14355,9 +14532,6 @@
         "minecraft:crimson_trapdoor": {
             "SCT": 1.125
         },
-        "minecraft:crossbow": {
-            "SCT": 11.846
-        },
         "minecraft:crying_obsidian": {
             "SCT": 5.0
         },
@@ -14524,7 +14698,7 @@
             "SCT": 90.0
         },
         "minecraft:dispenser": {
-            "SCT": 14.264
+            "SCT": 14.0
         },
         "minecraft:dragon_breath": {
             "SCT": 60.0
@@ -15785,9 +15959,6 @@
         },
         "minecraft:shears": {
             "SCT": 12.0
-        },
-        "minecraft:shield": {
-            "SCT": 8.25
         },
         "minecraft:shroomlight": {
             "SCT": 2.0
@@ -18454,7 +18625,7 @@
             "SCT": 174.525
         },
         "sophisticatedbackpacks:advanced_pump_upgrade": {
-            "SCT": 250.714
+            "SCT": 250.45
         },
         "sophisticatedbackpacks:advanced_refill_upgrade": {
             "SCT": 175.0
@@ -18631,7 +18802,7 @@
             "SCT": 75.0
         },
         "sophisticatedbackpacks:xp_pump_upgrade": {
-            "SCT": 525.714
+            "SCT": 525.45
         },
         "sophisticatedcore:ender_linker": {
             "SCT": 75.0
@@ -19026,6 +19197,9 @@
         "sophisticatedstorage:super_packing_tape": {
             "SCT": 20.4
         },
+        "sophisticatedstorage:tank": {
+            "SCT": 12.6
+        },
         "sophisticatedstorage:upgrade_base": {
             "SCT": 25.875
         },
@@ -19111,40 +19285,40 @@
             "SCT": 0.975
         },
         "supplementaries:cannon": {
-            "SCT": 45.389
+            "SCT": 45.125
         },
         "supplementaries:cannon_boat_acacia": {
-            "SCT": 47.264
+            "SCT": 47.0
         },
         "supplementaries:cannon_boat_birch": {
-            "SCT": 47.264
+            "SCT": 47.0
         },
         "supplementaries:cannon_boat_cherry": {
-            "SCT": 47.264
+            "SCT": 47.0
         },
         "supplementaries:cannon_boat_dark_oak": {
-            "SCT": 47.264
+            "SCT": 47.0
         },
         "supplementaries:cannon_boat_jungle": {
-            "SCT": 47.264
+            "SCT": 47.0
         },
         "supplementaries:cannon_boat_mangrove": {
-            "SCT": 47.264
+            "SCT": 47.0
         },
         "supplementaries:cannon_boat_oak": {
-            "SCT": 47.264
+            "SCT": 47.0
         },
         "supplementaries:cannon_boat_pale_oak": {
-            "SCT": 47.264
+            "SCT": 47.0
         },
         "supplementaries:cannon_boat_poplar": {
-            "SCT": 47.264
+            "SCT": 47.0
         },
         "supplementaries:cannon_boat_spruce": {
-            "SCT": 47.264
+            "SCT": 47.0
         },
         "supplementaries:cannon_raft_bamboo": {
-            "SCT": 47.639
+            "SCT": 47.375
         },
         "supplementaries:cannonball": {
             "SCT": 33.75
@@ -19183,10 +19357,10 @@
             "SCT": 1.852
         },
         "supplementaries:deepslate_lamp": {
-            "SCT": 1.034
+            "SCT": 1.05
         },
         "supplementaries:dispenser_minecart": {
-            "SCT": 44.264
+            "SCT": 44.0
         },
         "supplementaries:doormat": {
             "SCT": 2.0
@@ -19335,6 +19509,9 @@
         "supplementaries:redstone_illuminator": {
             "SCT": 45.0
         },
+        "supplementaries:redstone_lantern": {
+            "SCT": 15.524
+        },
         "supplementaries:relayer": {
             "SCT": 26.6
         },
@@ -19412,6 +19589,18 @@
         },
         "supplementaries:urn": {
             "SCT": 15.0
+        },
+        "supplementaries:waxed_copper_sconce": {
+            "SCT": 20.439
+        },
+        "supplementaries:waxed_exposed_copper_sconce": {
+            "SCT": 20.439
+        },
+        "supplementaries:waxed_oxidized_copper_sconce": {
+            "SCT": 20.439
+        },
+        "supplementaries:waxed_weathered_copper_sconce": {
+            "SCT": 20.439
         },
         "supplementaries:way_sign_acacia": {
             "SCT": 0.406

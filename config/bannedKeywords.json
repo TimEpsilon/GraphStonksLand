@@ -355,6 +355,18 @@
     "gtbcs_spell_lib:treasure_pouch",
     "hazentouvelib:soul_igniter",
     "crafting-dustydecorations:cowhide_rug_from_mooshroom_cowhide_rug",
-    "dustydecorations:smooth_stone_quoin"
+    "dustydecorations:smooth_stone_quoin",
+    "hazentouvelib:ender_igniter",
+    "hazentouvelib:crude_metal",
+    "hazentouvelib:crude_metal_block",
+    "hazentouvelib:steel_block",
+    "hazentouvelib:steel_ingot",
+    "hazentouvelib:steel_nugget",
+    "minecraft:bow",
+    "minecraft:crossbow",
+    "minecraft:shield",
+    "sophisticatedstorage:*_tank"
+
+
   ]
 }

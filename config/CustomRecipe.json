@@ -849,5 +849,50 @@
       "#minecraft:copper_lantern" : 1,
       "minecraft:honeycomb" : 1
     }
+  },
+  "irons_restrictions:common_upgrade" : {
+    "output" : {
+      "irons_restrictions:common_upgrade" : 1
+    },
+    "input" : {
+      "irons_spellbooks:common_ink" : 4,
+      "irons_spellbooks:upgrade_orb" : 1
+    }
+  },
+    "irons_restrictions:uncommon_upgrade" : {
+    "output" : {
+      "irons_restrictions:uncommon_upgrade" : 1
+    },
+    "input" : {
+      "irons_spellbooks:uncommon_ink" : 4,
+      "irons_spellbooks:upgrade_orb" : 1
+    }
+  },
+  "irons_restrictions:rare_upgrade" : {
+    "output" : {
+      "irons_restrictions:rare_upgrade" : 1
+    },
+    "input" : {
+      "irons_spellbooks:rare_ink" : 4,
+      "irons_spellbooks:upgrade_orb" : 1
+    }
+  },
+  "irons_restrictions:epic_upgrade" : {
+    "output" : {
+      "irons_restrictions:epic_upgrade" : 1
+    },
+    "input" : {
+      "irons_spellbooks:epic_ink" : 4,
+      "irons_spellbooks:upgrade_orb" : 1
+    }
+  },
+  "irons_restrictions:legendary_upgrade" : {
+    "output" : {
+      "irons_restrictions:legendary_upgrade" : 1
+    },
+    "input" : {
+      "irons_spellbooks:legendary_ink" : 4,
+      "irons_spellbooks:upgrade_orb" : 1
+    }
   }
 }
