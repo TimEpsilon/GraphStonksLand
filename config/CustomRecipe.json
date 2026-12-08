@@ -894,5 +894,923 @@
       "irons_spellbooks:legendary_ink" : 4,
       "irons_spellbooks:upgrade_orb" : 1
     }
-  }
+  },
+  "tide:coelacanth_bucket" : {
+	"output" : {
+		"tide:coelacanth_bucket" : 1
+	},
+	"input" : {
+			"tide:coelacanth" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:shooting_starfish_bucket" : {
+	"output" : {
+		"tide:shooting_starfish_bucket" : 1
+	},
+	"input" : {
+			"tide:shooting_starfish" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:dragon_fish_bucket" : {
+	"output" : {
+		"tide:dragon_fish_bucket" : 1
+	},
+	"input" : {
+			"tide:dragon_fish" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:alpha_fish_bucket" : {
+	"output" : {
+		"tide:alpha_fish_bucket" : 1
+	},
+	"input" : {
+			"tide:alpha_fish" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:voidseeker_bucket" : {
+	"output" : {
+		"tide:voidseeker_bucket" : 1
+	},
+	"input" : {
+			"tide:voidseeker" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:devils_hole_pupfish_bucket" : {
+	"output" : {
+		"tide:devils_hole_pupfish_bucket" : 1
+	},
+	"input" : {
+			"tide:devils_hole_pupfish" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:midas_fish_bucket" : {
+	"output" : {
+		"tide:midas_fish_bucket" : 1
+	},
+	"input" : {
+			"tide:midas_fish" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:great_white_shark_bucket" : {
+	"output" : {
+		"tide:great_white_shark_bucket" : 1
+	},
+	"input" : {
+			"tide:great_white_shark" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:shadow_shark_bucket" : {
+	"output" : {
+		"tide:shadow_shark_bucket" : 1
+	},
+	"input" : {
+			"tide:shadow_shark" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:sun_emblem_bucket" : {
+	"output" : {
+		"tide:sun_emblem_bucket" : 1
+	},
+	"input" : {
+			"tide:sun_emblem" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:bull_shark_bucket" : {
+	"output" : {
+		"tide:bull_shark_bucket" : 1
+	},
+	"input" : {
+			"tide:bull_shark" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:snatcher_squid_bucket" : {
+	"output" : {
+		"tide:snatcher_squid_bucket" : 1
+	},
+	"input" : {
+			"tide:snatcher_squid" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:uranias_pisces_bucket" : {
+	"output" : {
+		"tide:uranias_pisces_bucket" : 1
+	},
+	"input" : {
+			"tide:uranias_pisces" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:chasm_eel_bucket" : {
+	"output" : {
+		"tide:chasm_eel_bucket" : 1
+	},
+	"input" : {
+			"tide:chasm_eel" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:darkness_eater_bucket" : {
+	"output" : {
+		"tide:darkness_eater_bucket" : 1
+	},
+	"input" : {
+			"tide:darkness_eater" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:saturn_cuttlefish_bucket" : {
+	"output" : {
+		"tide:saturn_cuttlefish_bucket" : 1
+	},
+	"input" : {
+			"tide:saturn_cuttlefish" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:blazing_swordfish_bucket" : {
+	"output" : {
+		"tide:blazing_swordfish_bucket" : 1
+	},
+	"input" : {
+			"tide:blazing_swordfish" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:mantyvern_bucket" : {
+	"output" : {
+		"tide:mantyvern_bucket" : 1
+	},
+	"input" : {
+			"tide:mantyvern" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:neptune_koi_bucket" : {
+	"output" : {
+		"tide:neptune_koi_bucket" : 1
+	},
+	"input" : {
+			"tide:neptune_koi" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:marstilus_bucket" : {
+	"output" : {
+		"tide:marstilus_bucket" : 1
+	},
+	"input" : {
+			"tide:marstilus" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:mooneye_bucket" : {
+	"output" : {
+		"tide:mooneye_bucket" : 1
+	},
+	"input" : {
+			"tide:mooneye" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:echo_snapper_bucket" : {
+	"output" : {
+		"tide:echo_snapper_bucket" : 1
+	},
+	"input" : {
+			"tide:echo_snapper" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:pluto_snail_bucket" : {
+	"output" : {
+		"tide:pluto_snail_bucket" : 1
+	},
+	"input" : {
+			"tide:pluto_snail" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:windbass_bucket" : {
+	"output" : {
+		"tide:windbass_bucket" : 1
+	},
+	"input" : {
+			"tide:windbass" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:aquathorn_bucket" : {
+	"output" : {
+		"tide:aquathorn_bucket" : 1
+	},
+	"input" : {
+			"tide:aquathorn" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:elytrout_bucket" : {
+	"output" : {
+		"tide:elytrout_bucket" : 1
+	},
+	"input" : {
+			"tide:elytrout" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:sand_tiger_shark_bucket" : {
+	"output" : {
+		"tide:sand_tiger_shark_bucket" : 1
+	},
+	"input" : {
+			"tide:sand_tiger_shark" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:vengeance_bucket" : {
+	"output" : {
+		"tide:vengeance_bucket" : 1
+	},
+	"input" : {
+			"tide:vengeance" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:nephrosilu_bucket" : {
+	"output" : {
+		"tide:nephrosilu_bucket" : 1
+	},
+	"input" : {
+			"tide:nephrosilu" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:dutchman_sock_bucket" : {
+	"output" : {
+		"tide:dutchman_sock_bucket" : 1
+	},
+	"input" : {
+			"tide:dutchman_sock" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:mirage_catfish_bucket" : {
+	"output" : {
+		"tide:mirage_catfish_bucket" : 1
+	},
+	"input" : {
+			"tide:mirage_catfish" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:red_40_bucket" : {
+	"output" : {
+		"tide:red_40_bucket" : 1
+	},
+	"input" : {
+			"tide:red_40" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:witherfin_bucket" : {
+	"output" : {
+		"tide:witherfin_bucket" : 1
+	},
+	"input" : {
+			"tide:witherfin" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:pentapus_bucket" : {
+	"output" : {
+		"tide:pentapus_bucket" : 1
+	},
+	"input" : {
+			"tide:pentapus" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:spore_stalker_bucket" : {
+	"output" : {
+		"tide:spore_stalker_bucket" : 1
+	},
+	"input" : {
+			"tide:spore_stalker" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:frostbite_flounder_bucket" : {
+	"output" : {
+		"tide:frostbite_flounder_bucket" : 1
+	},
+	"input" : {
+			"tide:frostbite_flounder" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:soulscale_bucket" : {
+	"output" : {
+		"tide:soulscale_bucket" : 1
+	},
+	"input" : {
+			"tide:soulscale" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:crimson_fangjaw_bucket" : {
+	"output" : {
+		"tide:crimson_fangjaw_bucket" : 1
+	},
+	"input" : {
+			"tide:crimson_fangjaw" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:blossom_bass_bucket" : {
+	"output" : {
+		"tide:blossom_bass_bucket" : 1
+	},
+	"input" : {
+			"tide:blossom_bass" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:arapaima_bucket" : {
+	"output" : {
+		"tide:arapaima_bucket" : 1
+	},
+	"input" : {
+			"tide:arapaima" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:warped_guppy_bucket" : {
+	"output" : {
+		"tide:warped_guppy_bucket" : 1
+	},
+	"input" : {
+			"tide:warped_guppy" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:slimy_salmon_bucket" : {
+	"output" : {
+		"tide:slimy_salmon_bucket" : 1
+	},
+	"input" : {
+			"tide:slimy_salmon" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:bedrock_tetra_bucket" : {
+	"output" : {
+		"tide:bedrock_tetra_bucket" : 1
+	},
+	"input" : {
+			"tide:bedrock_tetra" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:gilded_minnow_bucket" : {
+	"output" : {
+		"tide:gilded_minnow_bucket" : 1
+	},
+	"input" : {
+			"tide:gilded_minnow" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:inferno_guppy_bucket" : {
+	"output" : {
+		"tide:inferno_guppy_bucket" : 1
+	},
+	"input" : {
+			"tide:inferno_guppy" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:luminescent_jellyfish_bucket" : {
+	"output" : {
+		"tide:luminescent_jellyfish_bucket" : 1
+	},
+	"input" : {
+			"tide:luminescent_jellyfish" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:manta_ray_bucket" : {
+	"output" : {
+		"tide:manta_ray_bucket" : 1
+	},
+	"input" : {
+			"tide:manta_ray" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:crystalline_carp_bucket" : {
+	"output" : {
+		"tide:crystalline_carp_bucket" : 1
+	},
+	"input" : {
+			"tide:crystalline_carp" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:sailfish_bucket" : {
+	"output" : {
+		"tide:sailfish_bucket" : 1
+	},
+	"input" : {
+			"tide:sailfish" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:sturgeon_bucket" : {
+	"output" : {
+		"tide:sturgeon_bucket" : 1
+	},
+	"input" : {
+			"tide:sturgeon" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:swordfish_bucket" : {
+	"output" : {
+		"tide:swordfish_bucket" : 1
+	},
+	"input" : {
+			"tide:swordfish" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:mahi_mahi_bucket" : {
+	"output" : {
+		"tide:mahi_mahi_bucket" : 1
+	},
+	"input" : {
+			"tide:mahi_mahi" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:violet_carp_bucket" : {
+	"output" : {
+		"tide:violet_carp_bucket" : 1
+	},
+	"input" : {
+			"tide:violet_carp" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:chorus_cod_bucket" : {
+	"output" : {
+		"tide:chorus_cod_bucket" : 1
+	},
+	"input" : {
+			"tide:chorus_cod" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:ender_glider_bucket" : {
+	"output" : {
+		"tide:ender_glider_bucket" : 1
+	},
+	"input" : {
+			"tide:ender_glider" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:endergazer_bucket" : {
+	"output" : {
+		"tide:endergazer_bucket" : 1
+	},
+	"input" : {
+			"tide:endergazer" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:judgment_fish_bucket" : {
+	"output" : {
+		"tide:judgment_fish_bucket" : 1
+	},
+	"input" : {
+			"tide:judgment_fish" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:deep_blue_bucket" : {
+	"output" : {
+		"tide:deep_blue_bucket" : 1
+	},
+	"input" : {
+			"tide:deep_blue" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:blue_neonfish_bucket" : {
+	"output" : {
+		"tide:blue_neonfish_bucket" : 1
+	},
+	"input" : {
+			"tide:blue_neonfish" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:volcano_tuna_bucket" : {
+	"output" : {
+		"tide:volcano_tuna_bucket" : 1
+	},
+	"input" : {
+			"tide:volcano_tuna" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:dripstone_darter_bucket" : {
+	"output" : {
+		"tide:dripstone_darter_bucket" : 1
+	},
+	"input" : {
+			"tide:dripstone_darter" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:obsidian_pike_bucket" : {
+	"output" : {
+		"tide:obsidian_pike_bucket" : 1
+	},
+	"input" : {
+			"tide:obsidian_pike" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:abyss_angler_bucket" : {
+	"output" : {
+		"tide:abyss_angler_bucket" : 1
+	},
+	"input" : {
+			"tide:abyss_angler" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:crystal_shrimp_bucket" : {
+	"output" : {
+		"tide:crystal_shrimp_bucket" : 1
+	},
+	"input" : {
+			"tide:crystal_shrimp" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:lapis_lanternfish_bucket" : {
+	"output" : {
+		"tide:lapis_lanternfish_bucket" : 1
+	},
+	"input" : {
+			"tide:lapis_lanternfish" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:catfish_bucket" : {
+	"output" : {
+		"tide:catfish_bucket" : 1
+	},
+	"input" : {
+			"tide:catfish" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:walleye_bucket" : {
+	"output" : {
+		"tide:walleye_bucket" : 1
+	},
+	"input" : {
+			"tide:walleye" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:iron_tetra_bucket" : {
+	"output" : {
+		"tide:iron_tetra_bucket" : 1
+	},
+	"input" : {
+			"tide:iron_tetra" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:anglerfish_bucket" : {
+	"output" : {
+		"tide:anglerfish_bucket" : 1
+	},
+	"input" : {
+			"tide:anglerfish" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:angelfish_bucket" : {
+	"output" : {
+		"tide:angelfish_bucket" : 1
+	},
+	"input" : {
+			"tide:angelfish" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:guppy_bucket" : {
+	"output" : {
+		"tide:guppy_bucket" : 1
+	},
+	"input" : {
+			"tide:guppy" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:glowfish_bucket" : {
+	"output" : {
+		"tide:glowfish_bucket" : 1
+	},
+	"input" : {
+			"tide:glowfish" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:bedrock_bug_bucket" : {
+	"output" : {
+		"tide:bedrock_bug_bucket" : 1
+	},
+	"input" : {
+			"tide:bedrock_bug" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:pale_clubfish_bucket" : {
+	"output" : {
+		"tide:pale_clubfish_bucket" : 1
+	},
+	"input" : {
+			"tide:pale_clubfish" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:enderfin_bucket" : {
+	"output" : {
+		"tide:enderfin_bucket" : 1
+	},
+	"input" : {
+			"tide:enderfin" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:sleepy_carp_bucket" : {
+	"output" : {
+		"tide:sleepy_carp_bucket" : 1
+	},
+	"input" : {
+			"tide:sleepy_carp" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:bluegill_bucket" : {
+	"output" : {
+		"tide:bluegill_bucket" : 1
+	},
+	"input" : {
+			"tide:bluegill" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:amber_rockfish_bucket" : {
+	"output" : {
+		"tide:amber_rockfish_bucket" : 1
+	},
+	"input" : {
+			"tide:amber_rockfish" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:incandescent_larva_bucket" : {
+	"output" : {
+		"tide:incandescent_larva_bucket" : 1
+	},
+	"input" : {
+			"tide:incandescent_larva" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:brook_trout_bucket" : {
+	"output" : {
+		"tide:brook_trout_bucket" : 1
+	},
+	"input" : {
+			"tide:brook_trout" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:carp_bucket" : {
+	"output" : {
+		"tide:carp_bucket" : 1
+	},
+	"input" : {
+			"tide:carp" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:white_crappie_bucket" : {
+	"output" : {
+		"tide:white_crappie_bucket" : 1
+	},
+	"input" : {
+			"tide:white_crappie" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:smallmouth_bass_bucket" : {
+	"output" : {
+		"tide:smallmouth_bass_bucket" : 1
+	},
+	"input" : {
+			"tide:smallmouth_bass" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:ember_koi_bucket" : {
+	"output" : {
+		"tide:ember_koi_bucket" : 1
+	},
+	"input" : {
+			"tide:ember_koi" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:ash_perch_bucket" : {
+	"output" : {
+		"tide:ash_perch_bucket" : 1
+	},
+	"input" : {
+			"tide:ash_perch" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:magma_mackerel_bucket" : {
+	"output" : {
+		"tide:magma_mackerel_bucket" : 1
+	},
+	"input" : {
+			"tide:magma_mackerel" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:black_crappie_bucket" : {
+	"output" : {
+		"tide:black_crappie_bucket" : 1
+	},
+	"input" : {
+			"tide:black_crappie" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:pike_bucket" : {
+	"output" : {
+		"tide:pike_bucket" : 1
+	},
+	"input" : {
+			"tide:pike" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:largemouth_bass_bucket" : {
+	"output" : {
+		"tide:largemouth_bass_bucket" : 1
+	},
+	"input" : {
+			"tide:largemouth_bass" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:snook_bucket" : {
+	"output" : {
+		"tide:snook_bucket" : 1
+	},
+	"input" : {
+			"tide:snook" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:rainbow_trout_bucket" : {
+	"output" : {
+		"tide:rainbow_trout_bucket" : 1
+	},
+	"input" : {
+			"tide:rainbow_trout" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:yellow_perch_bucket" : {
+	"output" : {
+		"tide:yellow_perch_bucket" : 1
+	},
+	"input" : {
+			"tide:yellow_perch" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:anchovy_bucket" : {
+	"output" : {
+		"tide:anchovy_bucket" : 1
+	},
+	"input" : {
+			"tide:anchovy" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:shadow_snapper_bucket" : {
+	"output" : {
+		"tide:shadow_snapper_bucket" : 1
+	},
+	"input" : {
+			"tide:shadow_snapper" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:deep_grouper_bucket" : {
+	"output" : {
+		"tide:deep_grouper_bucket" : 1
+	},
+	"input" : {
+			"tide:deep_grouper" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:flounder_bucket" : {
+	"output" : {
+		"tide:flounder_bucket" : 1
+	},
+	"input" : {
+			"tide:flounder" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:red_snapper_bucket" : {
+	"output" : {
+		"tide:red_snapper_bucket" : 1
+	},
+	"input" : {
+			"tide:red_snapper" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:cave_crawler_bucket" : {
+	"output" : {
+		"tide:cave_crawler_bucket" : 1
+	},
+	"input" : {
+			"tide:cave_crawler" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:cave_eel_bucket" : {
+	"output" : {
+		"tide:cave_eel_bucket" : 1
+	},
+	"input" : {
+			"tide:cave_eel" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:tuna_bucket" : {
+	"output" : {
+		"tide:tuna_bucket" : 1
+	},
+	"input" : {
+			"tide:tuna" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:ocean_perch_bucket" : {
+	"output" : {
+		"tide:ocean_perch_bucket" : 1
+	},
+	"input" : {
+			"tide:ocean_perch" : 1,
+			"minecraft:water_bucket" : 1
+	}
+},
+"tide:mackerel_bucket" : {
+	"output" : {
+		"tide:mackerel_bucket" : 1
+	},
+	"input" : {
+			"tide:mackerel" : 1,
+			"minecraft:water_bucket" : 1
+	}
+}
 }

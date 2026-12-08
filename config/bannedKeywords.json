@@ -121,7 +121,6 @@
     "aces_spell_utils:example_*",
     "crafting-irons_spellbooks:uninscribe_rune",
     "*-*from_removing_wax",
-    "*:*unfinished*",
     "fdlib:test_multiblock",
     "gtbcs_spell_lib:gsl_example_crit_staff",
     "gtbcs_spell_lib:gsl_example_item",
@@ -205,10 +204,6 @@
     "hazennstuff:fallen_angel_wings",
     "hazennstuff:catalyst",
     "hazennstuff:corn_beef",
-    "hazennstuff:fireblossom_gown_boots",
-    "hazennstuff:fireblossom_gown_chestplate",
-    "hazennstuff:fireblossom_gown_helmet",
-    "hazennstuff:fireblossom_gown_leggings",
     "hazennstuff:hydro_upgrade_orb",
     "hazennstuff:legacy_fireblossom_boots",
     "hazennstuff:legacy_fireblossom_chestplate",
@@ -365,8 +360,13 @@
     "minecraft:bow",
     "minecraft:crossbow",
     "minecraft:shield",
-    "sophisticatedstorage:*_tank"
-
-
+    "sophisticatedstorage:*_tank",
+    "eclipse_arcana:convergence_ring",
+    "eclipse_arcana:ninefold_*",
+    "eclipse_arcana:convergence_spell_book",
+    "create_hypertube:tube_scanner_unfinished",
+    "gtbcs_spell_lib:gsl_test_talent_curio",
+    "stonkstimecore:vault",
+    "relics:astral_satchel"
   ]
 }
