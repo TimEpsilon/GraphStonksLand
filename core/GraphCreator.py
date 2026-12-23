@@ -1,5 +1,6 @@
 import fnmatch
 import logging
+import pickle
 
 import numpy as np
 import json
@@ -88,6 +89,8 @@ class GraphCreator:
 
         # Graph pruning
         # Removes unnecessary ingredient / recipe nodes
+        # Doing it twice to remove ingredients and recipes
+        self._pruneGraph()
         self._pruneGraph()
 
         # Cycle collapsing
@@ -397,7 +400,6 @@ class GraphCreator:
         g = self.originalGraph
         toRemove = set()
         for node,data in g.nodes.data():
-            print(node)
             if data["type"] == "item" and self.originalGraph.in_degree(node) > 0:
                 mod = node.split(":")[0].replace("#","")
                 tmpRemove = set()
@@ -422,6 +424,8 @@ class GraphCreator:
 
     def _pruneGraph(self):
         for node,data in self.originalGraph.copy().nodes.data():
+            if "black_and_white_film" in node:
+                print(node,data,self.originalGraph.in_degree(node),self.originalGraph.out_degree(node))
             if data["type"] in ["ingredient", "recipe"] and self.originalGraph.in_degree(node) == 0:
                 self.log(f"Pruning {node}", level=logging.DEBUG)
                 self.originalGraph.remove_node(node)

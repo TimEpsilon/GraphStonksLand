@@ -1055,5 +1055,13 @@
     "supplementaries:exposed_copper_sconce",
     "supplementaries:oxidized_copper_sconce",
     "supplementaries:weathered_copper_sconce"
+  ],
+  "#exposure:color_film" : [
+    "exposure:color_film",
+    "exposure:developed_color_film"
+  ],
+  "#exposure:black_and_white_film" : [
+    "exposure:black_and_white_film",
+    "exposure:developed_black_and_white_film"
   ]
 }

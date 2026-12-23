@@ -774,6 +774,18 @@
         "#c:ores/emerald": {
             "SCT": 58.0
         },
+        "exposure:black_and_white_film": {
+            "SCT": 42.8
+        },
+        "exposure:developed_black_and_white_film": {
+            "SCT": 42.8
+        },
+        "exposure:color_film": {
+            "SCT": 60.717
+        },
+        "exposure:developed_color_film": {
+            "SCT": 60.717
+        },
         "#farmersdelight:canvas_signs": {
             "SCT": 9.333
         },
@@ -10582,7 +10594,10 @@
             "SCT": 7.583
         },
         "dustydecorations:gold_coins": {
-            "SCT": 0.0
+            "SCT": 5.832
+        },
+        "dustydecorations:gold_coins_block": {
+            "SCT": 11.668
         },
         "dustydecorations:gourd": {
             "SCT": 4.5
@@ -10951,7 +10966,7 @@
             "SCT": 123.0
         },
         "dustydecorations:scattered_gold_coins": {
-            "SCT": 0.0
+            "SCT": 1.458
         },
         "dustydecorations:scattered_papers": {
             "SCT": 0.3
@@ -11125,7 +11140,7 @@
             "SCT": 1.575
         },
         "dustydecorations:vintage_cash_register": {
-            "SCT": 73.992
+            "SCT": 79.824
         },
         "dustydecorations:vintage_globe": {
             "SCT": 66.1
@@ -11493,23 +11508,11 @@
         "exposure:album": {
             "SCT": 48.6
         },
-        "exposure:black_and_white_film": {
-            "SCT": 42.8
-        },
         "exposure:camera": {
             "SCT": 108.875
         },
         "exposure:camera_stand": {
             "SCT": 19.8
-        },
-        "exposure:color_film": {
-            "SCT": 60.717
-        },
-        "exposure:developed_black_and_white_film": {
-            "SCT": 0.0
-        },
-        "exposure:developed_color_film": {
-            "SCT": 0.0
         },
         "exposure:glass_photograph_frame": {
             "SCT": 20.7
