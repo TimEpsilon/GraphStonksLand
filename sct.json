@@ -775,16 +775,16 @@
             "SCT": 58.0
         },
         "exposure:black_and_white_film": {
-            "SCT": 42.8
+            "SCT": 0.533
         },
         "exposure:developed_black_and_white_film": {
-            "SCT": 42.8
+            "SCT": 0.533
         },
         "exposure:color_film": {
-            "SCT": 60.717
+            "SCT": 1.599
         },
         "exposure:developed_color_film": {
-            "SCT": 60.717
+            "SCT": 1.599
         },
         "#farmersdelight:canvas_signs": {
             "SCT": 9.333
@@ -9760,7 +9760,7 @@
             "SCT": 416.92
         },
         "createoreexcavation:vein_atlas": {
-            "SCT": 37.686
+            "SCT": 64.886
         },
         "createoreexcavation:vein_finder": {
             "SCT": 121.586
@@ -10726,7 +10726,7 @@
             "SCT": 0.6
         },
         "dustydecorations:globe": {
-            "SCT": 19.594
+            "SCT": 46.794
         },
         "dustydecorations:glow_berries_barrel": {
             "SCT": 22.3
@@ -11272,7 +11272,7 @@
             "SCT": 123.0
         },
         "dustydecorations:treasure_map": {
-            "SCT": 1.8
+            "SCT": 29.0
         },
         "dustydecorations:villager_paper_lantern": {
             "SCT": 60.262
@@ -11284,7 +11284,7 @@
             "SCT": 79.824
         },
         "dustydecorations:vintage_globe": {
-            "SCT": 66.1
+            "SCT": 93.3
         },
         "dustydecorations:warden_paper_lantern": {
             "SCT": 602.262
@@ -14988,11 +14988,17 @@
         "minecraft:fermented_spider_eye": {
             "SCT": 3.4
         },
+        "minecraft:filled_map": {
+            "SCT": 28.8
+        },
         "minecraft:fire_charge": {
             "SCT": 8.317
         },
         "minecraft:firework_rocket": {
             "SCT": 0.133
+        },
+        "minecraft:firework_star": {
+            "SCT": 0.4
         },
         "minecraft:fishing_rod": {
             "SCT": 7.2
@@ -15381,6 +15387,9 @@
         "minecraft:lime_wool_slab": {
             "SCT": 6.0
         },
+        "minecraft:lingering_potion": {
+            "SCT": 155.533
+        },
         "minecraft:lodestone": {
             "SCT": 1706.6
         },
@@ -15454,7 +15463,7 @@
             "SCT": 3.375
         },
         "minecraft:map": {
-            "SCT": 1.6
+            "SCT": 28.8
         },
         "minecraft:melon": {
             "SCT": 18.0
@@ -15915,6 +15924,9 @@
         "minecraft:potent_sulfur": {
             "SCT": 18.0
         },
+        "minecraft:potion": {
+            "SCT": 0.533
+        },
         "minecraft:powder_snow_bucket": {
             "SCT": 72.0
         },
@@ -16263,6 +16275,9 @@
         "minecraft:spire_armor_trim_smithing_template": {
             "SCT": 736.5
         },
+        "minecraft:splash_potion": {
+            "SCT": 7.0
+        },
         "minecraft:sponge": {
             "SCT": 58.0
         },
@@ -16404,6 +16419,9 @@
         "minecraft:sulfur_wall": {
             "SCT": 2.0
         },
+        "minecraft:suspicious_stew": {
+            "SCT": 1.275
+        },
         "minecraft:sweet_berries": {
             "SCT": 2.0
         },
@@ -16418,6 +16436,9 @@
         },
         "minecraft:tinted_glass": {
             "SCT": 20.672
+        },
+        "minecraft:tipped_arrow": {
+            "SCT": 20.342
         },
         "minecraft:tnt": {
             "SCT": 1.8
@@ -16695,6 +16716,9 @@
         "minecraft:writable_book": {
             "SCT": 18.6
         },
+        "minecraft:written_book": {
+            "SCT": 18.6
+        },
         "minecraft:yellow_concrete_slab": {
             "SCT": 0.112
         },
@@ -16825,10 +16849,10 @@
             "SCT": 79.31
         },
         "paraglider:enduring_mixture": {
-            "SCT": 35.336
+            "SCT": 35.869
         },
         "paraglider:energizing_mixture": {
-            "SCT": 12.0
+            "SCT": 12.533
         },
         "paraglider:heart_container": {
             "SCT": 2520.0
@@ -23044,7 +23068,7 @@
             "SCT": 6.662
         },
         "supplementaries:slice_map": {
-            "SCT": 43.588
+            "SCT": 70.788
         },
         "supplementaries:slidy_block": {
             "SCT": 9.0

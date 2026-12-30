@@ -2130,14 +2130,6 @@
       "required": false
     },
     {
-      "id": "minecraft:filled_map",
-      "required": false
-    },
-    {
-      "id": "minecraft:firework_star",
-      "required": false
-    },
-    {
       "id": "minecraft:fox_spawn_egg",
       "required": false
     },
@@ -2226,10 +2218,6 @@
       "required": false
     },
     {
-      "id": "minecraft:lingering_potion",
-      "required": false
-    },
-    {
       "id": "minecraft:llama_spawn_egg",
       "required": false
     },
@@ -2295,10 +2283,6 @@
     },
     {
       "id": "minecraft:polar_bear_spawn_egg",
-      "required": false
-    },
-    {
-      "id": "minecraft:potion",
       "required": false
     },
     {
@@ -2374,10 +2358,6 @@
       "required": false
     },
     {
-      "id": "minecraft:splash_potion",
-      "required": false
-    },
-    {
       "id": "minecraft:squid_spawn_egg",
       "required": false
     },
@@ -2402,15 +2382,7 @@
       "required": false
     },
     {
-      "id": "minecraft:suspicious_stew",
-      "required": false
-    },
-    {
       "id": "minecraft:tadpole_spawn_egg",
-      "required": false
-    },
-    {
-      "id": "minecraft:tipped_arrow",
       "required": false
     },
     {
@@ -2467,10 +2439,6 @@
     },
     {
       "id": "minecraft:wolf_spawn_egg",
-      "required": false
-    },
-    {
-      "id": "minecraft:written_book",
       "required": false
     },
     {
