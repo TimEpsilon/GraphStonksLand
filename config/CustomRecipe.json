@@ -1812,5 +1812,75 @@
 			"tide:mackerel" : 1,
 			"minecraft:water_bucket" : 1
 	}
-}
+},
+  "minecraft:potion" : {
+    "output" : {
+      "minecraft:potion" : 1
+    },
+    "input" : {
+      "minecraft:glass_bottle" : 1,
+      "minecraft:water-fluid1mB" : 333
+    }
+  },
+  "minecraft:splash_potion" : {
+    "output" : {
+      "minecraft:splash_potion" : 1
+    },
+    "input" : {
+      "minecraft:splash_potion" : 1,
+      "minecraft:gunpowder" : 1
+    }
+  },
+  "minecraft:lingering_potion" : {
+    "output" : {
+      "minecraft:lingering_potion" : 1
+    },
+    "input" : {
+      "minecraft:potion" : 1,
+      "minecraft:dragon_breath" : 1
+    }
+  },
+  "minecraft:suspicious_stew" : {
+    "output" : {
+      "minecraft:suspicious_stew" : 1
+    },
+    "input" : {
+      "minecraft:mushroom_stew" : 1,
+      "#flowers" : 1
+    }
+  },
+  "minecraft:written_book" : {
+    "output" : {
+      "minecraft:written_book" : 1
+    },
+    "input" : {
+      "minecraft:writable_book" : 1
+    }
+  },
+  "minecraft:filled_map" : {
+    "output" : {
+      "minecraft:filled_map" : 1
+    },
+    "input" : {
+      "minecraft:map" : 1
+    }
+  },
+  "minecraft:tipped_arrow" : {
+    "output" : {
+      "minecraft:tipped_arrow" : 8
+    },
+    "input" : {
+      "minecraft:arrow" : 8,
+      "minecraft:lingering_potion" : 1
+    }
+  },
+  "minecraft:firework_star" : {
+    "output" : {
+      "minecraft:firework_star" : 1
+    },
+    "input" : {
+      "minecraft:gunpowder" : 1,
+      "minecraft:red_dye" : 1
+    }
+  }
 }
