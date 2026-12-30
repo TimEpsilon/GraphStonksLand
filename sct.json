@@ -1395,6 +1395,12 @@
         "#c:ores/mithril": {
             "SCT": 130.0
         },
+        "music_disc_maker:custom_music_disc": {
+            "SCT": 27.0
+        },
+        "music_disc_maker:blank_disc": {
+            "SCT": 27.0
+        },
         "#c:music_discs": {
             "SCT": 1980.0
         },
@@ -1402,6 +1408,9 @@
             "SCT": 1980.0
         },
         "vista:cassette": {
+            "SCT": 1980.0
+        },
+        "vista:burned_cassette": {
             "SCT": 1980.0
         },
         "betterarcheology:music_disc_swings": {
@@ -1610,6 +1619,135 @@
         },
         "minecraft:nether_quartz_ore": {
             "SCT": 40.0
+        },
+        "#railways:caboosestyle_stack": {
+            "SCT": 38.95
+        },
+        "#railways:coalburner_stack": {
+            "SCT": 124.95
+        },
+        "#railways:conductor_caps": {
+            "SCT": 67.86
+        },
+        "#railways:copycat_headstocks": {
+            "SCT": 32.078
+        },
+        "#railways:deco_couplers": {
+            "SCT": 20.828
+        },
+        "#railways:palettes/dye_groups/riveted": {
+            "SCT": 20.25
+        },
+        "#railways:long_stack": {
+            "SCT": 20.95
+        },
+        "#railways:oilburner_stack": {
+            "SCT": 88.95
+        },
+        "railways:cyan_paint_pitcher": {
+            "SCT": 1.2
+        },
+        "railways:yellow_paint_pitcher": {
+            "SCT": 1.2
+        },
+        "railways:orange_paint_pitcher": {
+            "SCT": 1.2
+        },
+        "railways:red_paint_pitcher": {
+            "SCT": 1.2
+        },
+        "railways:dripstone_paint_pitcher": {
+            "SCT": 1.2
+        },
+        "railways:limestone_paint_pitcher": {
+            "SCT": 1.2
+        },
+        "railways:maroon_paint_pitcher": {
+            "SCT": 1.2
+        },
+        "railways:lime_paint_pitcher": {
+            "SCT": 1.2
+        },
+        "railways:magenta_paint_pitcher": {
+            "SCT": 1.2
+        },
+        "railways:royal_blue_paint_pitcher": {
+            "SCT": 1.2
+        },
+        "railways:brown_paint_pitcher": {
+            "SCT": 1.2
+        },
+        "railways:pine_green_paint_pitcher": {
+            "SCT": 1.2
+        },
+        "railways:chartreuse_paint_pitcher": {
+            "SCT": 1.2
+        },
+        "railways:black_paint_pitcher": {
+            "SCT": 1.2
+        },
+        "railways:sea_green_paint_pitcher": {
+            "SCT": 1.2
+        },
+        "railways:sandy_paint_pitcher": {
+            "SCT": 1.2
+        },
+        "railways:turquoise_paint_pitcher": {
+            "SCT": 1.2
+        },
+        "railways:vermilion_paint_pitcher": {
+            "SCT": 1.2
+        },
+        "railways:purple_paint_pitcher": {
+            "SCT": 1.2
+        },
+        "railways:blue_paint_pitcher": {
+            "SCT": 1.2
+        },
+        "railways:scorchia_paint_pitcher": {
+            "SCT": 1.2
+        },
+        "railways:olive_green_paint_pitcher": {
+            "SCT": 1.2
+        },
+        "railways:light_gray_paint_pitcher": {
+            "SCT": 1.2
+        },
+        "railways:ochrum_paint_pitcher": {
+            "SCT": 1.2
+        },
+        "railways:gray_paint_pitcher": {
+            "SCT": 1.2
+        },
+        "railways:light_blue_paint_pitcher": {
+            "SCT": 1.2
+        },
+        "railways:diorite_paint_pitcher": {
+            "SCT": 1.2
+        },
+        "railways:granite_paint_pitcher": {
+            "SCT": 1.2
+        },
+        "railways:green_paint_pitcher": {
+            "SCT": 1.2
+        },
+        "railways:pink_paint_pitcher": {
+            "SCT": 1.2
+        },
+        "railways:tuff_paint_pitcher": {
+            "SCT": 1.2
+        },
+        "railways:white_paint_pitcher": {
+            "SCT": 1.2
+        },
+        "#railways:streamlined_stack": {
+            "SCT": 52.95
+        },
+        "#railways:woodburner_stack": {
+            "SCT": 74.95
+        },
+        "#railways:wooden_headstocks": {
+            "SCT": 22.178
         },
         "#c:ores/randomium": {
             "SCT": 2200.0
@@ -8412,6 +8550,9 @@
         "create:zinc_nugget": {
             "SCT": 1.667
         },
+        "create_frapple:frapple": {
+            "SCT": 183.622
+        },
         "create_hypertube:hypertube": {
             "SCT": 2.268
         },
@@ -11549,6 +11690,12 @@
         },
         "exposure_polaroid:instant_color_slide": {
             "SCT": 2.9
+        },
+        "farmerscontracts:contract_board": {
+            "SCT": 110.8
+        },
+        "farmerscontracts:contract_box": {
+            "SCT": 0.8
         },
         "farmersdelight:acacia_cabinet": {
             "SCT": 10.122
@@ -16560,6 +16707,33 @@
         "minecraft:yellow_wool_slab": {
             "SCT": 6.0
         },
+        "music_disc_maker:album": {
+            "SCT": 24.4
+        },
+        "music_disc_maker:boombox": {
+            "SCT": 256.2
+        },
+        "music_disc_maker:disc_dyeing_table": {
+            "SCT": 4.0
+        },
+        "music_disc_maker:disc_pedestal": {
+            "SCT": 56.1
+        },
+        "music_disc_maker:golden_album": {
+            "SCT": 234.4
+        },
+        "music_disc_maker:golden_jukebox": {
+            "SCT": 322.2
+        },
+        "music_disc_maker:golden_jukebox_minecart": {
+            "SCT": 412.2
+        },
+        "music_disc_maker:music_disc_maker": {
+            "SCT": 118.2
+        },
+        "music_disc_maker:speaker": {
+            "SCT": 208.2
+        },
         "naturescompass:naturescompass": {
             "SCT": 122.0
         },
@@ -16898,6 +17072,3279 @@
         },
         "protection_pixel:workerhornetas_chestplate": {
             "SCT": 4548.582
+        },
+        "railways:benchcart": {
+            "SCT": 93.6
+        },
+        "railways:big_buffer": {
+            "SCT": 8.457
+        },
+        "railways:black_brass_wrapped_locometal": {
+            "SCT": 21.375
+        },
+        "railways:black_brass_wrapped_locometal_boiler": {
+            "SCT": 101.25
+        },
+        "railways:black_copper_wrapped_locometal": {
+            "SCT": 20.625
+        },
+        "railways:black_copper_wrapped_locometal_boiler": {
+            "SCT": 99.75
+        },
+        "railways:black_copper_wrapped_locometal_smokebox": {
+            "SCT": 20.625
+        },
+        "railways:black_flat_riveted_locometal": {
+            "SCT": 20.25
+        },
+        "railways:black_flat_slashed_locometal": {
+            "SCT": 20.25
+        },
+        "railways:black_folding_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:black_four_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:black_hazard_stripes_chevron_on_black": {
+            "SCT": 20.25
+        },
+        "railways:black_hazard_stripes_chevron_on_white": {
+            "SCT": 20.25
+        },
+        "railways:black_hazard_stripes_diagonal_on_black": {
+            "SCT": 20.25
+        },
+        "railways:black_hazard_stripes_diagonal_on_white": {
+            "SCT": 20.25
+        },
+        "railways:black_hinged_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:black_iron_wrapped_locometal": {
+            "SCT": 22.5
+        },
+        "railways:black_iron_wrapped_locometal_boiler": {
+            "SCT": 103.5
+        },
+        "railways:black_iron_wrapped_locometal_smokebox": {
+            "SCT": 22.5
+        },
+        "railways:black_locometal_boiler": {
+            "SCT": 99.0
+        },
+        "railways:black_locometal_end_ladder": {
+            "SCT": 10.125
+        },
+        "railways:black_locometal_flywheel": {
+            "SCT": 92.545
+        },
+        "railways:black_locometal_pillar": {
+            "SCT": 20.25
+        },
+        "railways:black_locometal_rung_ladder": {
+            "SCT": 10.125
+        },
+        "railways:black_locometal_smokebox": {
+            "SCT": 20.25
+        },
+        "railways:black_locometal_trapdoor": {
+            "SCT": 22.95
+        },
+        "railways:black_locometal_vent": {
+            "SCT": 20.25
+        },
+        "railways:black_plated_locometal": {
+            "SCT": 20.25
+        },
+        "railways:black_round_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:black_single_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:black_slashed_locometal": {
+            "SCT": 20.25
+        },
+        "railways:black_sliding_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:black_two_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:black_wrapped_locometal_smokebox": {
+            "SCT": 21.375
+        },
+        "railways:blue_brass_wrapped_locometal": {
+            "SCT": 21.375
+        },
+        "railways:blue_brass_wrapped_locometal_boiler": {
+            "SCT": 101.25
+        },
+        "railways:blue_copper_wrapped_locometal": {
+            "SCT": 20.625
+        },
+        "railways:blue_copper_wrapped_locometal_boiler": {
+            "SCT": 99.75
+        },
+        "railways:blue_copper_wrapped_locometal_smokebox": {
+            "SCT": 20.625
+        },
+        "railways:blue_flat_riveted_locometal": {
+            "SCT": 20.25
+        },
+        "railways:blue_flat_slashed_locometal": {
+            "SCT": 20.25
+        },
+        "railways:blue_folding_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:blue_four_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:blue_hazard_stripes_chevron_on_black": {
+            "SCT": 20.25
+        },
+        "railways:blue_hazard_stripes_chevron_on_white": {
+            "SCT": 20.25
+        },
+        "railways:blue_hazard_stripes_diagonal_on_black": {
+            "SCT": 20.25
+        },
+        "railways:blue_hazard_stripes_diagonal_on_white": {
+            "SCT": 20.25
+        },
+        "railways:blue_hinged_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:blue_iron_wrapped_locometal": {
+            "SCT": 22.5
+        },
+        "railways:blue_iron_wrapped_locometal_boiler": {
+            "SCT": 103.5
+        },
+        "railways:blue_iron_wrapped_locometal_smokebox": {
+            "SCT": 22.5
+        },
+        "railways:blue_locometal_boiler": {
+            "SCT": 99.0
+        },
+        "railways:blue_locometal_end_ladder": {
+            "SCT": 10.125
+        },
+        "railways:blue_locometal_flywheel": {
+            "SCT": 92.545
+        },
+        "railways:blue_locometal_pillar": {
+            "SCT": 20.25
+        },
+        "railways:blue_locometal_rung_ladder": {
+            "SCT": 10.125
+        },
+        "railways:blue_locometal_smokebox": {
+            "SCT": 20.25
+        },
+        "railways:blue_locometal_trapdoor": {
+            "SCT": 22.95
+        },
+        "railways:blue_locometal_vent": {
+            "SCT": 20.25
+        },
+        "railways:blue_plated_locometal": {
+            "SCT": 20.25
+        },
+        "railways:blue_round_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:blue_single_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:blue_slashed_locometal": {
+            "SCT": 20.25
+        },
+        "railways:blue_sliding_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:blue_two_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:blue_wrapped_locometal_smokebox": {
+            "SCT": 21.375
+        },
+        "railways:brass_wrapped_locometal": {
+            "SCT": 21.375
+        },
+        "railways:brass_wrapped_locometal_boiler": {
+            "SCT": 101.25
+        },
+        "railways:brown_brass_wrapped_locometal": {
+            "SCT": 21.375
+        },
+        "railways:brown_brass_wrapped_locometal_boiler": {
+            "SCT": 101.25
+        },
+        "railways:brown_copper_wrapped_locometal": {
+            "SCT": 20.625
+        },
+        "railways:brown_copper_wrapped_locometal_boiler": {
+            "SCT": 99.75
+        },
+        "railways:brown_copper_wrapped_locometal_smokebox": {
+            "SCT": 20.625
+        },
+        "railways:brown_flat_riveted_locometal": {
+            "SCT": 20.25
+        },
+        "railways:brown_flat_slashed_locometal": {
+            "SCT": 20.25
+        },
+        "railways:brown_folding_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:brown_four_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:brown_hazard_stripes_chevron_on_black": {
+            "SCT": 20.25
+        },
+        "railways:brown_hazard_stripes_chevron_on_white": {
+            "SCT": 20.25
+        },
+        "railways:brown_hazard_stripes_diagonal_on_black": {
+            "SCT": 20.25
+        },
+        "railways:brown_hazard_stripes_diagonal_on_white": {
+            "SCT": 20.25
+        },
+        "railways:brown_hinged_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:brown_iron_wrapped_locometal": {
+            "SCT": 22.5
+        },
+        "railways:brown_iron_wrapped_locometal_boiler": {
+            "SCT": 103.5
+        },
+        "railways:brown_iron_wrapped_locometal_smokebox": {
+            "SCT": 22.5
+        },
+        "railways:brown_locometal_boiler": {
+            "SCT": 99.0
+        },
+        "railways:brown_locometal_end_ladder": {
+            "SCT": 10.125
+        },
+        "railways:brown_locometal_flywheel": {
+            "SCT": 92.545
+        },
+        "railways:brown_locometal_pillar": {
+            "SCT": 20.25
+        },
+        "railways:brown_locometal_rung_ladder": {
+            "SCT": 10.125
+        },
+        "railways:brown_locometal_smokebox": {
+            "SCT": 20.25
+        },
+        "railways:brown_locometal_trapdoor": {
+            "SCT": 22.95
+        },
+        "railways:brown_locometal_vent": {
+            "SCT": 20.25
+        },
+        "railways:brown_plated_locometal": {
+            "SCT": 20.25
+        },
+        "railways:brown_round_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:brown_single_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:brown_slashed_locometal": {
+            "SCT": 20.25
+        },
+        "railways:brown_sliding_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:brown_two_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:brown_wrapped_locometal_smokebox": {
+            "SCT": 21.375
+        },
+        "railways:buffer": {
+            "SCT": 106.884
+        },
+        "railways:chartreuse_brass_wrapped_locometal": {
+            "SCT": 21.375
+        },
+        "railways:chartreuse_brass_wrapped_locometal_boiler": {
+            "SCT": 101.25
+        },
+        "railways:chartreuse_copper_wrapped_locometal": {
+            "SCT": 20.625
+        },
+        "railways:chartreuse_copper_wrapped_locometal_boiler": {
+            "SCT": 99.75
+        },
+        "railways:chartreuse_copper_wrapped_locometal_smokebox": {
+            "SCT": 20.625
+        },
+        "railways:chartreuse_flat_riveted_locometal": {
+            "SCT": 20.25
+        },
+        "railways:chartreuse_flat_slashed_locometal": {
+            "SCT": 20.25
+        },
+        "railways:chartreuse_folding_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:chartreuse_four_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:chartreuse_hazard_stripes_chevron_on_black": {
+            "SCT": 20.25
+        },
+        "railways:chartreuse_hazard_stripes_chevron_on_white": {
+            "SCT": 20.25
+        },
+        "railways:chartreuse_hazard_stripes_diagonal_on_black": {
+            "SCT": 20.25
+        },
+        "railways:chartreuse_hazard_stripes_diagonal_on_white": {
+            "SCT": 20.25
+        },
+        "railways:chartreuse_hinged_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:chartreuse_iron_wrapped_locometal": {
+            "SCT": 22.5
+        },
+        "railways:chartreuse_iron_wrapped_locometal_boiler": {
+            "SCT": 103.5
+        },
+        "railways:chartreuse_iron_wrapped_locometal_smokebox": {
+            "SCT": 22.5
+        },
+        "railways:chartreuse_locometal_boiler": {
+            "SCT": 99.0
+        },
+        "railways:chartreuse_locometal_end_ladder": {
+            "SCT": 10.125
+        },
+        "railways:chartreuse_locometal_flywheel": {
+            "SCT": 92.545
+        },
+        "railways:chartreuse_locometal_pillar": {
+            "SCT": 20.25
+        },
+        "railways:chartreuse_locometal_rung_ladder": {
+            "SCT": 10.125
+        },
+        "railways:chartreuse_locometal_smokebox": {
+            "SCT": 20.25
+        },
+        "railways:chartreuse_locometal_trapdoor": {
+            "SCT": 22.95
+        },
+        "railways:chartreuse_locometal_vent": {
+            "SCT": 20.25
+        },
+        "railways:chartreuse_plated_locometal": {
+            "SCT": 20.25
+        },
+        "railways:chartreuse_round_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:chartreuse_single_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:chartreuse_slashed_locometal": {
+            "SCT": 20.25
+        },
+        "railways:chartreuse_sliding_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:chartreuse_two_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:chartreuse_wrapped_locometal_smokebox": {
+            "SCT": 21.375
+        },
+        "railways:conductor_vent": {
+            "SCT": 4.5
+        },
+        "railways:conductor_whistle": {
+            "SCT": 3.997
+        },
+        "railways:copper_wrapped_locometal": {
+            "SCT": 20.625
+        },
+        "railways:copper_wrapped_locometal_boiler": {
+            "SCT": 99.75
+        },
+        "railways:copper_wrapped_locometal_smokebox": {
+            "SCT": 20.625
+        },
+        "railways:cyan_brass_wrapped_locometal": {
+            "SCT": 21.375
+        },
+        "railways:cyan_brass_wrapped_locometal_boiler": {
+            "SCT": 101.25
+        },
+        "railways:cyan_copper_wrapped_locometal": {
+            "SCT": 20.625
+        },
+        "railways:cyan_copper_wrapped_locometal_boiler": {
+            "SCT": 99.75
+        },
+        "railways:cyan_copper_wrapped_locometal_smokebox": {
+            "SCT": 20.625
+        },
+        "railways:cyan_flat_riveted_locometal": {
+            "SCT": 20.25
+        },
+        "railways:cyan_flat_slashed_locometal": {
+            "SCT": 20.25
+        },
+        "railways:cyan_folding_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:cyan_four_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:cyan_hazard_stripes_chevron_on_black": {
+            "SCT": 20.25
+        },
+        "railways:cyan_hazard_stripes_chevron_on_white": {
+            "SCT": 20.25
+        },
+        "railways:cyan_hazard_stripes_diagonal_on_black": {
+            "SCT": 20.25
+        },
+        "railways:cyan_hazard_stripes_diagonal_on_white": {
+            "SCT": 20.25
+        },
+        "railways:cyan_hinged_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:cyan_iron_wrapped_locometal": {
+            "SCT": 22.5
+        },
+        "railways:cyan_iron_wrapped_locometal_boiler": {
+            "SCT": 103.5
+        },
+        "railways:cyan_iron_wrapped_locometal_smokebox": {
+            "SCT": 22.5
+        },
+        "railways:cyan_locometal_boiler": {
+            "SCT": 99.0
+        },
+        "railways:cyan_locometal_end_ladder": {
+            "SCT": 10.125
+        },
+        "railways:cyan_locometal_flywheel": {
+            "SCT": 92.545
+        },
+        "railways:cyan_locometal_pillar": {
+            "SCT": 20.25
+        },
+        "railways:cyan_locometal_rung_ladder": {
+            "SCT": 10.125
+        },
+        "railways:cyan_locometal_smokebox": {
+            "SCT": 20.25
+        },
+        "railways:cyan_locometal_trapdoor": {
+            "SCT": 22.95
+        },
+        "railways:cyan_locometal_vent": {
+            "SCT": 20.25
+        },
+        "railways:cyan_plated_locometal": {
+            "SCT": 20.25
+        },
+        "railways:cyan_round_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:cyan_single_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:cyan_slashed_locometal": {
+            "SCT": 20.25
+        },
+        "railways:cyan_sliding_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:cyan_two_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:cyan_wrapped_locometal_smokebox": {
+            "SCT": 21.375
+        },
+        "railways:diorite_brass_wrapped_locometal": {
+            "SCT": 21.375
+        },
+        "railways:diorite_brass_wrapped_locometal_boiler": {
+            "SCT": 101.25
+        },
+        "railways:diorite_copper_wrapped_locometal": {
+            "SCT": 20.625
+        },
+        "railways:diorite_copper_wrapped_locometal_boiler": {
+            "SCT": 99.75
+        },
+        "railways:diorite_copper_wrapped_locometal_smokebox": {
+            "SCT": 20.625
+        },
+        "railways:diorite_flat_riveted_locometal": {
+            "SCT": 20.25
+        },
+        "railways:diorite_flat_slashed_locometal": {
+            "SCT": 20.25
+        },
+        "railways:diorite_folding_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:diorite_four_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:diorite_hazard_stripes_chevron_on_black": {
+            "SCT": 20.25
+        },
+        "railways:diorite_hazard_stripes_chevron_on_white": {
+            "SCT": 20.25
+        },
+        "railways:diorite_hazard_stripes_diagonal_on_black": {
+            "SCT": 20.25
+        },
+        "railways:diorite_hazard_stripes_diagonal_on_white": {
+            "SCT": 20.25
+        },
+        "railways:diorite_hinged_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:diorite_iron_wrapped_locometal": {
+            "SCT": 22.5
+        },
+        "railways:diorite_iron_wrapped_locometal_boiler": {
+            "SCT": 103.5
+        },
+        "railways:diorite_iron_wrapped_locometal_smokebox": {
+            "SCT": 22.5
+        },
+        "railways:diorite_locometal_boiler": {
+            "SCT": 99.0
+        },
+        "railways:diorite_locometal_end_ladder": {
+            "SCT": 10.125
+        },
+        "railways:diorite_locometal_flywheel": {
+            "SCT": 92.545
+        },
+        "railways:diorite_locometal_pillar": {
+            "SCT": 20.25
+        },
+        "railways:diorite_locometal_rung_ladder": {
+            "SCT": 10.125
+        },
+        "railways:diorite_locometal_smokebox": {
+            "SCT": 20.25
+        },
+        "railways:diorite_locometal_trapdoor": {
+            "SCT": 22.95
+        },
+        "railways:diorite_locometal_vent": {
+            "SCT": 20.25
+        },
+        "railways:diorite_plated_locometal": {
+            "SCT": 20.25
+        },
+        "railways:diorite_round_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:diorite_single_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:diorite_slashed_locometal": {
+            "SCT": 20.25
+        },
+        "railways:diorite_sliding_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:diorite_two_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:diorite_wrapped_locometal_smokebox": {
+            "SCT": 21.375
+        },
+        "railways:dripstone_brass_wrapped_locometal": {
+            "SCT": 21.375
+        },
+        "railways:dripstone_brass_wrapped_locometal_boiler": {
+            "SCT": 101.25
+        },
+        "railways:dripstone_copper_wrapped_locometal": {
+            "SCT": 20.625
+        },
+        "railways:dripstone_copper_wrapped_locometal_boiler": {
+            "SCT": 99.75
+        },
+        "railways:dripstone_copper_wrapped_locometal_smokebox": {
+            "SCT": 20.625
+        },
+        "railways:dripstone_flat_riveted_locometal": {
+            "SCT": 20.25
+        },
+        "railways:dripstone_flat_slashed_locometal": {
+            "SCT": 20.25
+        },
+        "railways:dripstone_folding_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:dripstone_four_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:dripstone_hazard_stripes_chevron_on_black": {
+            "SCT": 20.25
+        },
+        "railways:dripstone_hazard_stripes_chevron_on_white": {
+            "SCT": 20.25
+        },
+        "railways:dripstone_hazard_stripes_diagonal_on_black": {
+            "SCT": 20.25
+        },
+        "railways:dripstone_hazard_stripes_diagonal_on_white": {
+            "SCT": 20.25
+        },
+        "railways:dripstone_hinged_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:dripstone_iron_wrapped_locometal": {
+            "SCT": 22.5
+        },
+        "railways:dripstone_iron_wrapped_locometal_boiler": {
+            "SCT": 103.5
+        },
+        "railways:dripstone_iron_wrapped_locometal_smokebox": {
+            "SCT": 22.5
+        },
+        "railways:dripstone_locometal_boiler": {
+            "SCT": 99.0
+        },
+        "railways:dripstone_locometal_end_ladder": {
+            "SCT": 10.125
+        },
+        "railways:dripstone_locometal_flywheel": {
+            "SCT": 92.545
+        },
+        "railways:dripstone_locometal_pillar": {
+            "SCT": 20.25
+        },
+        "railways:dripstone_locometal_rung_ladder": {
+            "SCT": 10.125
+        },
+        "railways:dripstone_locometal_smokebox": {
+            "SCT": 20.25
+        },
+        "railways:dripstone_locometal_trapdoor": {
+            "SCT": 22.95
+        },
+        "railways:dripstone_locometal_vent": {
+            "SCT": 20.25
+        },
+        "railways:dripstone_plated_locometal": {
+            "SCT": 20.25
+        },
+        "railways:dripstone_round_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:dripstone_single_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:dripstone_slashed_locometal": {
+            "SCT": 20.25
+        },
+        "railways:dripstone_sliding_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:dripstone_two_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:dripstone_wrapped_locometal_smokebox": {
+            "SCT": 21.375
+        },
+        "railways:empty_paint_pitcher": {
+            "SCT": 0.2
+        },
+        "railways:flat_riveted_locometal": {
+            "SCT": 20.25
+        },
+        "railways:flat_slashed_locometal": {
+            "SCT": 20.25
+        },
+        "railways:folding_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:four_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:fuel_tank": {
+            "SCT": 23.294
+        },
+        "railways:granite_brass_wrapped_locometal": {
+            "SCT": 21.375
+        },
+        "railways:granite_brass_wrapped_locometal_boiler": {
+            "SCT": 101.25
+        },
+        "railways:granite_copper_wrapped_locometal": {
+            "SCT": 20.625
+        },
+        "railways:granite_copper_wrapped_locometal_boiler": {
+            "SCT": 99.75
+        },
+        "railways:granite_copper_wrapped_locometal_smokebox": {
+            "SCT": 20.625
+        },
+        "railways:granite_flat_riveted_locometal": {
+            "SCT": 20.25
+        },
+        "railways:granite_flat_slashed_locometal": {
+            "SCT": 20.25
+        },
+        "railways:granite_folding_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:granite_four_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:granite_hazard_stripes_chevron_on_black": {
+            "SCT": 20.25
+        },
+        "railways:granite_hazard_stripes_chevron_on_white": {
+            "SCT": 20.25
+        },
+        "railways:granite_hazard_stripes_diagonal_on_black": {
+            "SCT": 20.25
+        },
+        "railways:granite_hazard_stripes_diagonal_on_white": {
+            "SCT": 20.25
+        },
+        "railways:granite_hinged_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:granite_iron_wrapped_locometal": {
+            "SCT": 22.5
+        },
+        "railways:granite_iron_wrapped_locometal_boiler": {
+            "SCT": 103.5
+        },
+        "railways:granite_iron_wrapped_locometal_smokebox": {
+            "SCT": 22.5
+        },
+        "railways:granite_locometal_boiler": {
+            "SCT": 99.0
+        },
+        "railways:granite_locometal_end_ladder": {
+            "SCT": 10.125
+        },
+        "railways:granite_locometal_flywheel": {
+            "SCT": 92.545
+        },
+        "railways:granite_locometal_pillar": {
+            "SCT": 20.25
+        },
+        "railways:granite_locometal_rung_ladder": {
+            "SCT": 10.125
+        },
+        "railways:granite_locometal_smokebox": {
+            "SCT": 20.25
+        },
+        "railways:granite_locometal_trapdoor": {
+            "SCT": 22.95
+        },
+        "railways:granite_locometal_vent": {
+            "SCT": 20.25
+        },
+        "railways:granite_plated_locometal": {
+            "SCT": 20.25
+        },
+        "railways:granite_round_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:granite_single_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:granite_slashed_locometal": {
+            "SCT": 20.25
+        },
+        "railways:granite_sliding_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:granite_two_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:granite_wrapped_locometal_smokebox": {
+            "SCT": 21.375
+        },
+        "railways:gray_brass_wrapped_locometal": {
+            "SCT": 21.375
+        },
+        "railways:gray_brass_wrapped_locometal_boiler": {
+            "SCT": 101.25
+        },
+        "railways:gray_copper_wrapped_locometal": {
+            "SCT": 20.625
+        },
+        "railways:gray_copper_wrapped_locometal_boiler": {
+            "SCT": 99.75
+        },
+        "railways:gray_copper_wrapped_locometal_smokebox": {
+            "SCT": 20.625
+        },
+        "railways:gray_flat_riveted_locometal": {
+            "SCT": 20.25
+        },
+        "railways:gray_flat_slashed_locometal": {
+            "SCT": 20.25
+        },
+        "railways:gray_folding_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:gray_four_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:gray_hazard_stripes_chevron_on_black": {
+            "SCT": 20.25
+        },
+        "railways:gray_hazard_stripes_chevron_on_white": {
+            "SCT": 20.25
+        },
+        "railways:gray_hazard_stripes_diagonal_on_black": {
+            "SCT": 20.25
+        },
+        "railways:gray_hazard_stripes_diagonal_on_white": {
+            "SCT": 20.25
+        },
+        "railways:gray_hinged_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:gray_iron_wrapped_locometal": {
+            "SCT": 22.5
+        },
+        "railways:gray_iron_wrapped_locometal_boiler": {
+            "SCT": 103.5
+        },
+        "railways:gray_iron_wrapped_locometal_smokebox": {
+            "SCT": 22.5
+        },
+        "railways:gray_locometal_boiler": {
+            "SCT": 99.0
+        },
+        "railways:gray_locometal_end_ladder": {
+            "SCT": 10.125
+        },
+        "railways:gray_locometal_flywheel": {
+            "SCT": 92.545
+        },
+        "railways:gray_locometal_pillar": {
+            "SCT": 20.25
+        },
+        "railways:gray_locometal_rung_ladder": {
+            "SCT": 10.125
+        },
+        "railways:gray_locometal_smokebox": {
+            "SCT": 20.25
+        },
+        "railways:gray_locometal_trapdoor": {
+            "SCT": 22.95
+        },
+        "railways:gray_locometal_vent": {
+            "SCT": 20.25
+        },
+        "railways:gray_plated_locometal": {
+            "SCT": 20.25
+        },
+        "railways:gray_round_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:gray_single_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:gray_slashed_locometal": {
+            "SCT": 20.25
+        },
+        "railways:gray_sliding_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:gray_two_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:gray_wrapped_locometal_smokebox": {
+            "SCT": 21.375
+        },
+        "railways:green_brass_wrapped_locometal": {
+            "SCT": 21.375
+        },
+        "railways:green_brass_wrapped_locometal_boiler": {
+            "SCT": 101.25
+        },
+        "railways:green_copper_wrapped_locometal": {
+            "SCT": 20.625
+        },
+        "railways:green_copper_wrapped_locometal_boiler": {
+            "SCT": 99.75
+        },
+        "railways:green_copper_wrapped_locometal_smokebox": {
+            "SCT": 20.625
+        },
+        "railways:green_flat_riveted_locometal": {
+            "SCT": 20.25
+        },
+        "railways:green_flat_slashed_locometal": {
+            "SCT": 20.25
+        },
+        "railways:green_folding_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:green_four_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:green_hazard_stripes_chevron_on_black": {
+            "SCT": 20.25
+        },
+        "railways:green_hazard_stripes_chevron_on_white": {
+            "SCT": 20.25
+        },
+        "railways:green_hazard_stripes_diagonal_on_black": {
+            "SCT": 20.25
+        },
+        "railways:green_hazard_stripes_diagonal_on_white": {
+            "SCT": 20.25
+        },
+        "railways:green_hinged_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:green_iron_wrapped_locometal": {
+            "SCT": 22.5
+        },
+        "railways:green_iron_wrapped_locometal_boiler": {
+            "SCT": 103.5
+        },
+        "railways:green_iron_wrapped_locometal_smokebox": {
+            "SCT": 22.5
+        },
+        "railways:green_locometal_boiler": {
+            "SCT": 99.0
+        },
+        "railways:green_locometal_end_ladder": {
+            "SCT": 10.125
+        },
+        "railways:green_locometal_flywheel": {
+            "SCT": 92.545
+        },
+        "railways:green_locometal_pillar": {
+            "SCT": 20.25
+        },
+        "railways:green_locometal_rung_ladder": {
+            "SCT": 10.125
+        },
+        "railways:green_locometal_smokebox": {
+            "SCT": 20.25
+        },
+        "railways:green_locometal_trapdoor": {
+            "SCT": 22.95
+        },
+        "railways:green_locometal_vent": {
+            "SCT": 20.25
+        },
+        "railways:green_plated_locometal": {
+            "SCT": 20.25
+        },
+        "railways:green_round_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:green_single_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:green_slashed_locometal": {
+            "SCT": 20.25
+        },
+        "railways:green_sliding_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:green_two_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:green_wrapped_locometal_smokebox": {
+            "SCT": 21.375
+        },
+        "railways:handcar": {
+            "SCT": 303.979
+        },
+        "railways:hazard_stripes_chevron_on_black": {
+            "SCT": 20.25
+        },
+        "railways:hazard_stripes_chevron_on_white": {
+            "SCT": 20.25
+        },
+        "railways:hazard_stripes_diagonal_on_black": {
+            "SCT": 20.25
+        },
+        "railways:hazard_stripes_diagonal_on_white": {
+            "SCT": 20.25
+        },
+        "railways:hinged_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:iron_wrapped_locometal": {
+            "SCT": 22.5
+        },
+        "railways:iron_wrapped_locometal_boiler": {
+            "SCT": 103.5
+        },
+        "railways:iron_wrapped_locometal_smokebox": {
+            "SCT": 22.5
+        },
+        "railways:jukeboxcart": {
+            "SCT": 202.2
+        },
+        "railways:light_blue_brass_wrapped_locometal": {
+            "SCT": 21.375
+        },
+        "railways:light_blue_brass_wrapped_locometal_boiler": {
+            "SCT": 101.25
+        },
+        "railways:light_blue_copper_wrapped_locometal": {
+            "SCT": 20.625
+        },
+        "railways:light_blue_copper_wrapped_locometal_boiler": {
+            "SCT": 99.75
+        },
+        "railways:light_blue_copper_wrapped_locometal_smokebox": {
+            "SCT": 20.625
+        },
+        "railways:light_blue_flat_riveted_locometal": {
+            "SCT": 20.25
+        },
+        "railways:light_blue_flat_slashed_locometal": {
+            "SCT": 20.25
+        },
+        "railways:light_blue_folding_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:light_blue_four_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:light_blue_hazard_stripes_chevron_on_black": {
+            "SCT": 20.25
+        },
+        "railways:light_blue_hazard_stripes_chevron_on_white": {
+            "SCT": 20.25
+        },
+        "railways:light_blue_hazard_stripes_diagonal_on_black": {
+            "SCT": 20.25
+        },
+        "railways:light_blue_hazard_stripes_diagonal_on_white": {
+            "SCT": 20.25
+        },
+        "railways:light_blue_hinged_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:light_blue_iron_wrapped_locometal": {
+            "SCT": 22.5
+        },
+        "railways:light_blue_iron_wrapped_locometal_boiler": {
+            "SCT": 103.5
+        },
+        "railways:light_blue_iron_wrapped_locometal_smokebox": {
+            "SCT": 22.5
+        },
+        "railways:light_blue_locometal_boiler": {
+            "SCT": 99.0
+        },
+        "railways:light_blue_locometal_end_ladder": {
+            "SCT": 10.125
+        },
+        "railways:light_blue_locometal_flywheel": {
+            "SCT": 92.545
+        },
+        "railways:light_blue_locometal_pillar": {
+            "SCT": 20.25
+        },
+        "railways:light_blue_locometal_rung_ladder": {
+            "SCT": 10.125
+        },
+        "railways:light_blue_locometal_smokebox": {
+            "SCT": 20.25
+        },
+        "railways:light_blue_locometal_trapdoor": {
+            "SCT": 22.95
+        },
+        "railways:light_blue_locometal_vent": {
+            "SCT": 20.25
+        },
+        "railways:light_blue_plated_locometal": {
+            "SCT": 20.25
+        },
+        "railways:light_blue_round_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:light_blue_single_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:light_blue_slashed_locometal": {
+            "SCT": 20.25
+        },
+        "railways:light_blue_sliding_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:light_blue_two_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:light_blue_wrapped_locometal_smokebox": {
+            "SCT": 21.375
+        },
+        "railways:light_gray_brass_wrapped_locometal": {
+            "SCT": 21.375
+        },
+        "railways:light_gray_brass_wrapped_locometal_boiler": {
+            "SCT": 101.25
+        },
+        "railways:light_gray_copper_wrapped_locometal": {
+            "SCT": 20.625
+        },
+        "railways:light_gray_copper_wrapped_locometal_boiler": {
+            "SCT": 99.75
+        },
+        "railways:light_gray_copper_wrapped_locometal_smokebox": {
+            "SCT": 20.625
+        },
+        "railways:light_gray_flat_riveted_locometal": {
+            "SCT": 20.25
+        },
+        "railways:light_gray_flat_slashed_locometal": {
+            "SCT": 20.25
+        },
+        "railways:light_gray_folding_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:light_gray_four_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:light_gray_hazard_stripes_chevron_on_black": {
+            "SCT": 20.25
+        },
+        "railways:light_gray_hazard_stripes_chevron_on_white": {
+            "SCT": 20.25
+        },
+        "railways:light_gray_hazard_stripes_diagonal_on_black": {
+            "SCT": 20.25
+        },
+        "railways:light_gray_hazard_stripes_diagonal_on_white": {
+            "SCT": 20.25
+        },
+        "railways:light_gray_hinged_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:light_gray_iron_wrapped_locometal": {
+            "SCT": 22.5
+        },
+        "railways:light_gray_iron_wrapped_locometal_boiler": {
+            "SCT": 103.5
+        },
+        "railways:light_gray_iron_wrapped_locometal_smokebox": {
+            "SCT": 22.5
+        },
+        "railways:light_gray_locometal_boiler": {
+            "SCT": 99.0
+        },
+        "railways:light_gray_locometal_end_ladder": {
+            "SCT": 10.125
+        },
+        "railways:light_gray_locometal_flywheel": {
+            "SCT": 92.545
+        },
+        "railways:light_gray_locometal_pillar": {
+            "SCT": 20.25
+        },
+        "railways:light_gray_locometal_rung_ladder": {
+            "SCT": 10.125
+        },
+        "railways:light_gray_locometal_smokebox": {
+            "SCT": 20.25
+        },
+        "railways:light_gray_locometal_trapdoor": {
+            "SCT": 22.95
+        },
+        "railways:light_gray_locometal_vent": {
+            "SCT": 20.25
+        },
+        "railways:light_gray_plated_locometal": {
+            "SCT": 20.25
+        },
+        "railways:light_gray_round_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:light_gray_single_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:light_gray_slashed_locometal": {
+            "SCT": 20.25
+        },
+        "railways:light_gray_sliding_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:light_gray_two_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:light_gray_wrapped_locometal_smokebox": {
+            "SCT": 21.375
+        },
+        "railways:lime_brass_wrapped_locometal": {
+            "SCT": 21.375
+        },
+        "railways:lime_brass_wrapped_locometal_boiler": {
+            "SCT": 101.25
+        },
+        "railways:lime_copper_wrapped_locometal": {
+            "SCT": 20.625
+        },
+        "railways:lime_copper_wrapped_locometal_boiler": {
+            "SCT": 99.75
+        },
+        "railways:lime_copper_wrapped_locometal_smokebox": {
+            "SCT": 20.625
+        },
+        "railways:lime_flat_riveted_locometal": {
+            "SCT": 20.25
+        },
+        "railways:lime_flat_slashed_locometal": {
+            "SCT": 20.25
+        },
+        "railways:lime_folding_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:lime_four_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:lime_hazard_stripes_chevron_on_black": {
+            "SCT": 20.25
+        },
+        "railways:lime_hazard_stripes_chevron_on_white": {
+            "SCT": 20.25
+        },
+        "railways:lime_hazard_stripes_diagonal_on_black": {
+            "SCT": 20.25
+        },
+        "railways:lime_hazard_stripes_diagonal_on_white": {
+            "SCT": 20.25
+        },
+        "railways:lime_hinged_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:lime_iron_wrapped_locometal": {
+            "SCT": 22.5
+        },
+        "railways:lime_iron_wrapped_locometal_boiler": {
+            "SCT": 103.5
+        },
+        "railways:lime_iron_wrapped_locometal_smokebox": {
+            "SCT": 22.5
+        },
+        "railways:lime_locometal_boiler": {
+            "SCT": 99.0
+        },
+        "railways:lime_locometal_end_ladder": {
+            "SCT": 10.125
+        },
+        "railways:lime_locometal_flywheel": {
+            "SCT": 92.545
+        },
+        "railways:lime_locometal_pillar": {
+            "SCT": 20.25
+        },
+        "railways:lime_locometal_rung_ladder": {
+            "SCT": 10.125
+        },
+        "railways:lime_locometal_smokebox": {
+            "SCT": 20.25
+        },
+        "railways:lime_locometal_trapdoor": {
+            "SCT": 22.95
+        },
+        "railways:lime_locometal_vent": {
+            "SCT": 20.25
+        },
+        "railways:lime_plated_locometal": {
+            "SCT": 20.25
+        },
+        "railways:lime_round_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:lime_single_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:lime_slashed_locometal": {
+            "SCT": 20.25
+        },
+        "railways:lime_sliding_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:lime_two_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:lime_wrapped_locometal_smokebox": {
+            "SCT": 21.375
+        },
+        "railways:limestone_brass_wrapped_locometal": {
+            "SCT": 21.375
+        },
+        "railways:limestone_brass_wrapped_locometal_boiler": {
+            "SCT": 101.25
+        },
+        "railways:limestone_copper_wrapped_locometal": {
+            "SCT": 20.625
+        },
+        "railways:limestone_copper_wrapped_locometal_boiler": {
+            "SCT": 99.75
+        },
+        "railways:limestone_copper_wrapped_locometal_smokebox": {
+            "SCT": 20.625
+        },
+        "railways:limestone_flat_riveted_locometal": {
+            "SCT": 20.25
+        },
+        "railways:limestone_flat_slashed_locometal": {
+            "SCT": 20.25
+        },
+        "railways:limestone_folding_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:limestone_four_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:limestone_hazard_stripes_chevron_on_black": {
+            "SCT": 20.25
+        },
+        "railways:limestone_hazard_stripes_chevron_on_white": {
+            "SCT": 20.25
+        },
+        "railways:limestone_hazard_stripes_diagonal_on_black": {
+            "SCT": 20.25
+        },
+        "railways:limestone_hazard_stripes_diagonal_on_white": {
+            "SCT": 20.25
+        },
+        "railways:limestone_hinged_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:limestone_iron_wrapped_locometal": {
+            "SCT": 22.5
+        },
+        "railways:limestone_iron_wrapped_locometal_boiler": {
+            "SCT": 103.5
+        },
+        "railways:limestone_iron_wrapped_locometal_smokebox": {
+            "SCT": 22.5
+        },
+        "railways:limestone_locometal_boiler": {
+            "SCT": 99.0
+        },
+        "railways:limestone_locometal_end_ladder": {
+            "SCT": 10.125
+        },
+        "railways:limestone_locometal_flywheel": {
+            "SCT": 92.545
+        },
+        "railways:limestone_locometal_pillar": {
+            "SCT": 20.25
+        },
+        "railways:limestone_locometal_rung_ladder": {
+            "SCT": 10.125
+        },
+        "railways:limestone_locometal_smokebox": {
+            "SCT": 20.25
+        },
+        "railways:limestone_locometal_trapdoor": {
+            "SCT": 22.95
+        },
+        "railways:limestone_locometal_vent": {
+            "SCT": 20.25
+        },
+        "railways:limestone_plated_locometal": {
+            "SCT": 20.25
+        },
+        "railways:limestone_round_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:limestone_single_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:limestone_slashed_locometal": {
+            "SCT": 20.25
+        },
+        "railways:limestone_sliding_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:limestone_two_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:limestone_wrapped_locometal_smokebox": {
+            "SCT": 21.375
+        },
+        "railways:locometal_boiler": {
+            "SCT": 99.0
+        },
+        "railways:locometal_end_ladder": {
+            "SCT": 10.125
+        },
+        "railways:locometal_flywheel": {
+            "SCT": 92.545
+        },
+        "railways:locometal_pillar": {
+            "SCT": 20.25
+        },
+        "railways:locometal_rung_ladder": {
+            "SCT": 10.125
+        },
+        "railways:locometal_smokebox": {
+            "SCT": 20.25
+        },
+        "railways:locometal_trapdoor": {
+            "SCT": 22.95
+        },
+        "railways:locometal_vent": {
+            "SCT": 20.25
+        },
+        "railways:magenta_brass_wrapped_locometal": {
+            "SCT": 21.375
+        },
+        "railways:magenta_brass_wrapped_locometal_boiler": {
+            "SCT": 101.25
+        },
+        "railways:magenta_copper_wrapped_locometal": {
+            "SCT": 20.625
+        },
+        "railways:magenta_copper_wrapped_locometal_boiler": {
+            "SCT": 99.75
+        },
+        "railways:magenta_copper_wrapped_locometal_smokebox": {
+            "SCT": 20.625
+        },
+        "railways:magenta_flat_riveted_locometal": {
+            "SCT": 20.25
+        },
+        "railways:magenta_flat_slashed_locometal": {
+            "SCT": 20.25
+        },
+        "railways:magenta_folding_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:magenta_four_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:magenta_hazard_stripes_chevron_on_black": {
+            "SCT": 20.25
+        },
+        "railways:magenta_hazard_stripes_chevron_on_white": {
+            "SCT": 20.25
+        },
+        "railways:magenta_hazard_stripes_diagonal_on_black": {
+            "SCT": 20.25
+        },
+        "railways:magenta_hazard_stripes_diagonal_on_white": {
+            "SCT": 20.25
+        },
+        "railways:magenta_hinged_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:magenta_iron_wrapped_locometal": {
+            "SCT": 22.5
+        },
+        "railways:magenta_iron_wrapped_locometal_boiler": {
+            "SCT": 103.5
+        },
+        "railways:magenta_iron_wrapped_locometal_smokebox": {
+            "SCT": 22.5
+        },
+        "railways:magenta_locometal_boiler": {
+            "SCT": 99.0
+        },
+        "railways:magenta_locometal_end_ladder": {
+            "SCT": 10.125
+        },
+        "railways:magenta_locometal_flywheel": {
+            "SCT": 92.545
+        },
+        "railways:magenta_locometal_pillar": {
+            "SCT": 20.25
+        },
+        "railways:magenta_locometal_rung_ladder": {
+            "SCT": 10.125
+        },
+        "railways:magenta_locometal_smokebox": {
+            "SCT": 20.25
+        },
+        "railways:magenta_locometal_trapdoor": {
+            "SCT": 22.95
+        },
+        "railways:magenta_locometal_vent": {
+            "SCT": 20.25
+        },
+        "railways:magenta_plated_locometal": {
+            "SCT": 20.25
+        },
+        "railways:magenta_round_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:magenta_single_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:magenta_slashed_locometal": {
+            "SCT": 20.25
+        },
+        "railways:magenta_sliding_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:magenta_two_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:magenta_wrapped_locometal_smokebox": {
+            "SCT": 21.375
+        },
+        "railways:maroon_brass_wrapped_locometal": {
+            "SCT": 21.375
+        },
+        "railways:maroon_brass_wrapped_locometal_boiler": {
+            "SCT": 101.25
+        },
+        "railways:maroon_copper_wrapped_locometal": {
+            "SCT": 20.625
+        },
+        "railways:maroon_copper_wrapped_locometal_boiler": {
+            "SCT": 99.75
+        },
+        "railways:maroon_copper_wrapped_locometal_smokebox": {
+            "SCT": 20.625
+        },
+        "railways:maroon_flat_riveted_locometal": {
+            "SCT": 20.25
+        },
+        "railways:maroon_flat_slashed_locometal": {
+            "SCT": 20.25
+        },
+        "railways:maroon_folding_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:maroon_four_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:maroon_hazard_stripes_chevron_on_black": {
+            "SCT": 20.25
+        },
+        "railways:maroon_hazard_stripes_chevron_on_white": {
+            "SCT": 20.25
+        },
+        "railways:maroon_hazard_stripes_diagonal_on_black": {
+            "SCT": 20.25
+        },
+        "railways:maroon_hazard_stripes_diagonal_on_white": {
+            "SCT": 20.25
+        },
+        "railways:maroon_hinged_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:maroon_iron_wrapped_locometal": {
+            "SCT": 22.5
+        },
+        "railways:maroon_iron_wrapped_locometal_boiler": {
+            "SCT": 103.5
+        },
+        "railways:maroon_iron_wrapped_locometal_smokebox": {
+            "SCT": 22.5
+        },
+        "railways:maroon_locometal_boiler": {
+            "SCT": 99.0
+        },
+        "railways:maroon_locometal_end_ladder": {
+            "SCT": 10.125
+        },
+        "railways:maroon_locometal_flywheel": {
+            "SCT": 92.545
+        },
+        "railways:maroon_locometal_pillar": {
+            "SCT": 20.25
+        },
+        "railways:maroon_locometal_rung_ladder": {
+            "SCT": 10.125
+        },
+        "railways:maroon_locometal_smokebox": {
+            "SCT": 20.25
+        },
+        "railways:maroon_locometal_trapdoor": {
+            "SCT": 22.95
+        },
+        "railways:maroon_locometal_vent": {
+            "SCT": 20.25
+        },
+        "railways:maroon_plated_locometal": {
+            "SCT": 20.25
+        },
+        "railways:maroon_round_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:maroon_single_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:maroon_slashed_locometal": {
+            "SCT": 20.25
+        },
+        "railways:maroon_sliding_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:maroon_two_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:maroon_wrapped_locometal_smokebox": {
+            "SCT": 21.375
+        },
+        "railways:ochrum_brass_wrapped_locometal": {
+            "SCT": 21.375
+        },
+        "railways:ochrum_brass_wrapped_locometal_boiler": {
+            "SCT": 101.25
+        },
+        "railways:ochrum_copper_wrapped_locometal": {
+            "SCT": 20.625
+        },
+        "railways:ochrum_copper_wrapped_locometal_boiler": {
+            "SCT": 99.75
+        },
+        "railways:ochrum_copper_wrapped_locometal_smokebox": {
+            "SCT": 20.625
+        },
+        "railways:ochrum_flat_riveted_locometal": {
+            "SCT": 20.25
+        },
+        "railways:ochrum_flat_slashed_locometal": {
+            "SCT": 20.25
+        },
+        "railways:ochrum_folding_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:ochrum_four_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:ochrum_hazard_stripes_chevron_on_black": {
+            "SCT": 20.25
+        },
+        "railways:ochrum_hazard_stripes_chevron_on_white": {
+            "SCT": 20.25
+        },
+        "railways:ochrum_hazard_stripes_diagonal_on_black": {
+            "SCT": 20.25
+        },
+        "railways:ochrum_hazard_stripes_diagonal_on_white": {
+            "SCT": 20.25
+        },
+        "railways:ochrum_hinged_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:ochrum_iron_wrapped_locometal": {
+            "SCT": 22.5
+        },
+        "railways:ochrum_iron_wrapped_locometal_boiler": {
+            "SCT": 103.5
+        },
+        "railways:ochrum_iron_wrapped_locometal_smokebox": {
+            "SCT": 22.5
+        },
+        "railways:ochrum_locometal_boiler": {
+            "SCT": 99.0
+        },
+        "railways:ochrum_locometal_end_ladder": {
+            "SCT": 10.125
+        },
+        "railways:ochrum_locometal_flywheel": {
+            "SCT": 92.545
+        },
+        "railways:ochrum_locometal_pillar": {
+            "SCT": 20.25
+        },
+        "railways:ochrum_locometal_rung_ladder": {
+            "SCT": 10.125
+        },
+        "railways:ochrum_locometal_smokebox": {
+            "SCT": 20.25
+        },
+        "railways:ochrum_locometal_trapdoor": {
+            "SCT": 22.95
+        },
+        "railways:ochrum_locometal_vent": {
+            "SCT": 20.25
+        },
+        "railways:ochrum_plated_locometal": {
+            "SCT": 20.25
+        },
+        "railways:ochrum_round_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:ochrum_single_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:ochrum_slashed_locometal": {
+            "SCT": 20.25
+        },
+        "railways:ochrum_sliding_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:ochrum_two_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:ochrum_wrapped_locometal_smokebox": {
+            "SCT": 21.375
+        },
+        "railways:olive_green_brass_wrapped_locometal": {
+            "SCT": 21.375
+        },
+        "railways:olive_green_brass_wrapped_locometal_boiler": {
+            "SCT": 101.25
+        },
+        "railways:olive_green_copper_wrapped_locometal": {
+            "SCT": 20.625
+        },
+        "railways:olive_green_copper_wrapped_locometal_boiler": {
+            "SCT": 99.75
+        },
+        "railways:olive_green_copper_wrapped_locometal_smokebox": {
+            "SCT": 20.625
+        },
+        "railways:olive_green_flat_riveted_locometal": {
+            "SCT": 20.25
+        },
+        "railways:olive_green_flat_slashed_locometal": {
+            "SCT": 20.25
+        },
+        "railways:olive_green_folding_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:olive_green_four_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:olive_green_hazard_stripes_chevron_on_black": {
+            "SCT": 20.25
+        },
+        "railways:olive_green_hazard_stripes_chevron_on_white": {
+            "SCT": 20.25
+        },
+        "railways:olive_green_hazard_stripes_diagonal_on_black": {
+            "SCT": 20.25
+        },
+        "railways:olive_green_hazard_stripes_diagonal_on_white": {
+            "SCT": 20.25
+        },
+        "railways:olive_green_hinged_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:olive_green_iron_wrapped_locometal": {
+            "SCT": 22.5
+        },
+        "railways:olive_green_iron_wrapped_locometal_boiler": {
+            "SCT": 103.5
+        },
+        "railways:olive_green_iron_wrapped_locometal_smokebox": {
+            "SCT": 22.5
+        },
+        "railways:olive_green_locometal_boiler": {
+            "SCT": 99.0
+        },
+        "railways:olive_green_locometal_end_ladder": {
+            "SCT": 10.125
+        },
+        "railways:olive_green_locometal_flywheel": {
+            "SCT": 92.545
+        },
+        "railways:olive_green_locometal_pillar": {
+            "SCT": 20.25
+        },
+        "railways:olive_green_locometal_rung_ladder": {
+            "SCT": 10.125
+        },
+        "railways:olive_green_locometal_smokebox": {
+            "SCT": 20.25
+        },
+        "railways:olive_green_locometal_trapdoor": {
+            "SCT": 22.95
+        },
+        "railways:olive_green_locometal_vent": {
+            "SCT": 20.25
+        },
+        "railways:olive_green_plated_locometal": {
+            "SCT": 20.25
+        },
+        "railways:olive_green_round_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:olive_green_single_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:olive_green_slashed_locometal": {
+            "SCT": 20.25
+        },
+        "railways:olive_green_sliding_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:olive_green_two_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:olive_green_wrapped_locometal_smokebox": {
+            "SCT": 21.375
+        },
+        "railways:orange_brass_wrapped_locometal": {
+            "SCT": 21.375
+        },
+        "railways:orange_brass_wrapped_locometal_boiler": {
+            "SCT": 101.25
+        },
+        "railways:orange_copper_wrapped_locometal": {
+            "SCT": 20.625
+        },
+        "railways:orange_copper_wrapped_locometal_boiler": {
+            "SCT": 99.75
+        },
+        "railways:orange_copper_wrapped_locometal_smokebox": {
+            "SCT": 20.625
+        },
+        "railways:orange_flat_riveted_locometal": {
+            "SCT": 20.25
+        },
+        "railways:orange_flat_slashed_locometal": {
+            "SCT": 20.25
+        },
+        "railways:orange_folding_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:orange_four_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:orange_hazard_stripes_chevron_on_black": {
+            "SCT": 20.25
+        },
+        "railways:orange_hazard_stripes_chevron_on_white": {
+            "SCT": 20.25
+        },
+        "railways:orange_hazard_stripes_diagonal_on_black": {
+            "SCT": 20.25
+        },
+        "railways:orange_hazard_stripes_diagonal_on_white": {
+            "SCT": 20.25
+        },
+        "railways:orange_hinged_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:orange_iron_wrapped_locometal": {
+            "SCT": 22.5
+        },
+        "railways:orange_iron_wrapped_locometal_boiler": {
+            "SCT": 103.5
+        },
+        "railways:orange_iron_wrapped_locometal_smokebox": {
+            "SCT": 22.5
+        },
+        "railways:orange_locometal_boiler": {
+            "SCT": 99.0
+        },
+        "railways:orange_locometal_end_ladder": {
+            "SCT": 10.125
+        },
+        "railways:orange_locometal_flywheel": {
+            "SCT": 92.545
+        },
+        "railways:orange_locometal_pillar": {
+            "SCT": 20.25
+        },
+        "railways:orange_locometal_rung_ladder": {
+            "SCT": 10.125
+        },
+        "railways:orange_locometal_smokebox": {
+            "SCT": 20.25
+        },
+        "railways:orange_locometal_trapdoor": {
+            "SCT": 22.95
+        },
+        "railways:orange_locometal_vent": {
+            "SCT": 20.25
+        },
+        "railways:orange_plated_locometal": {
+            "SCT": 20.25
+        },
+        "railways:orange_round_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:orange_single_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:orange_slashed_locometal": {
+            "SCT": 20.25
+        },
+        "railways:orange_sliding_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:orange_two_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:orange_wrapped_locometal_smokebox": {
+            "SCT": 21.375
+        },
+        "railways:paint_brush": {
+            "SCT": 21.4
+        },
+        "railways:pine_green_brass_wrapped_locometal": {
+            "SCT": 21.375
+        },
+        "railways:pine_green_brass_wrapped_locometal_boiler": {
+            "SCT": 101.25
+        },
+        "railways:pine_green_copper_wrapped_locometal": {
+            "SCT": 20.625
+        },
+        "railways:pine_green_copper_wrapped_locometal_boiler": {
+            "SCT": 99.75
+        },
+        "railways:pine_green_copper_wrapped_locometal_smokebox": {
+            "SCT": 20.625
+        },
+        "railways:pine_green_flat_riveted_locometal": {
+            "SCT": 20.25
+        },
+        "railways:pine_green_flat_slashed_locometal": {
+            "SCT": 20.25
+        },
+        "railways:pine_green_folding_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:pine_green_four_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:pine_green_hazard_stripes_chevron_on_black": {
+            "SCT": 20.25
+        },
+        "railways:pine_green_hazard_stripes_chevron_on_white": {
+            "SCT": 20.25
+        },
+        "railways:pine_green_hazard_stripes_diagonal_on_black": {
+            "SCT": 20.25
+        },
+        "railways:pine_green_hazard_stripes_diagonal_on_white": {
+            "SCT": 20.25
+        },
+        "railways:pine_green_hinged_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:pine_green_iron_wrapped_locometal": {
+            "SCT": 22.5
+        },
+        "railways:pine_green_iron_wrapped_locometal_boiler": {
+            "SCT": 103.5
+        },
+        "railways:pine_green_iron_wrapped_locometal_smokebox": {
+            "SCT": 22.5
+        },
+        "railways:pine_green_locometal_boiler": {
+            "SCT": 99.0
+        },
+        "railways:pine_green_locometal_end_ladder": {
+            "SCT": 10.125
+        },
+        "railways:pine_green_locometal_flywheel": {
+            "SCT": 92.545
+        },
+        "railways:pine_green_locometal_pillar": {
+            "SCT": 20.25
+        },
+        "railways:pine_green_locometal_rung_ladder": {
+            "SCT": 10.125
+        },
+        "railways:pine_green_locometal_smokebox": {
+            "SCT": 20.25
+        },
+        "railways:pine_green_locometal_trapdoor": {
+            "SCT": 22.95
+        },
+        "railways:pine_green_locometal_vent": {
+            "SCT": 20.25
+        },
+        "railways:pine_green_plated_locometal": {
+            "SCT": 20.25
+        },
+        "railways:pine_green_round_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:pine_green_single_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:pine_green_slashed_locometal": {
+            "SCT": 20.25
+        },
+        "railways:pine_green_sliding_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:pine_green_two_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:pine_green_wrapped_locometal_smokebox": {
+            "SCT": 21.375
+        },
+        "railways:pink_brass_wrapped_locometal": {
+            "SCT": 21.375
+        },
+        "railways:pink_brass_wrapped_locometal_boiler": {
+            "SCT": 101.25
+        },
+        "railways:pink_copper_wrapped_locometal": {
+            "SCT": 20.625
+        },
+        "railways:pink_copper_wrapped_locometal_boiler": {
+            "SCT": 99.75
+        },
+        "railways:pink_copper_wrapped_locometal_smokebox": {
+            "SCT": 20.625
+        },
+        "railways:pink_flat_riveted_locometal": {
+            "SCT": 20.25
+        },
+        "railways:pink_flat_slashed_locometal": {
+            "SCT": 20.25
+        },
+        "railways:pink_folding_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:pink_four_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:pink_hazard_stripes_chevron_on_black": {
+            "SCT": 20.25
+        },
+        "railways:pink_hazard_stripes_chevron_on_white": {
+            "SCT": 20.25
+        },
+        "railways:pink_hazard_stripes_diagonal_on_black": {
+            "SCT": 20.25
+        },
+        "railways:pink_hazard_stripes_diagonal_on_white": {
+            "SCT": 20.25
+        },
+        "railways:pink_hinged_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:pink_iron_wrapped_locometal": {
+            "SCT": 22.5
+        },
+        "railways:pink_iron_wrapped_locometal_boiler": {
+            "SCT": 103.5
+        },
+        "railways:pink_iron_wrapped_locometal_smokebox": {
+            "SCT": 22.5
+        },
+        "railways:pink_locometal_boiler": {
+            "SCT": 99.0
+        },
+        "railways:pink_locometal_end_ladder": {
+            "SCT": 10.125
+        },
+        "railways:pink_locometal_flywheel": {
+            "SCT": 92.545
+        },
+        "railways:pink_locometal_pillar": {
+            "SCT": 20.25
+        },
+        "railways:pink_locometal_rung_ladder": {
+            "SCT": 10.125
+        },
+        "railways:pink_locometal_smokebox": {
+            "SCT": 20.25
+        },
+        "railways:pink_locometal_trapdoor": {
+            "SCT": 22.95
+        },
+        "railways:pink_locometal_vent": {
+            "SCT": 20.25
+        },
+        "railways:pink_plated_locometal": {
+            "SCT": 20.25
+        },
+        "railways:pink_round_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:pink_single_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:pink_slashed_locometal": {
+            "SCT": 20.25
+        },
+        "railways:pink_sliding_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:pink_two_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:pink_wrapped_locometal_smokebox": {
+            "SCT": 21.375
+        },
+        "railways:plated_locometal": {
+            "SCT": 20.25
+        },
+        "railways:portable_fuel_interface": {
+            "SCT": 29.798
+        },
+        "railways:purple_brass_wrapped_locometal": {
+            "SCT": 21.375
+        },
+        "railways:purple_brass_wrapped_locometal_boiler": {
+            "SCT": 101.25
+        },
+        "railways:purple_copper_wrapped_locometal": {
+            "SCT": 20.625
+        },
+        "railways:purple_copper_wrapped_locometal_boiler": {
+            "SCT": 99.75
+        },
+        "railways:purple_copper_wrapped_locometal_smokebox": {
+            "SCT": 20.625
+        },
+        "railways:purple_flat_riveted_locometal": {
+            "SCT": 20.25
+        },
+        "railways:purple_flat_slashed_locometal": {
+            "SCT": 20.25
+        },
+        "railways:purple_folding_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:purple_four_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:purple_hazard_stripes_chevron_on_black": {
+            "SCT": 20.25
+        },
+        "railways:purple_hazard_stripes_chevron_on_white": {
+            "SCT": 20.25
+        },
+        "railways:purple_hazard_stripes_diagonal_on_black": {
+            "SCT": 20.25
+        },
+        "railways:purple_hazard_stripes_diagonal_on_white": {
+            "SCT": 20.25
+        },
+        "railways:purple_hinged_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:purple_iron_wrapped_locometal": {
+            "SCT": 22.5
+        },
+        "railways:purple_iron_wrapped_locometal_boiler": {
+            "SCT": 103.5
+        },
+        "railways:purple_iron_wrapped_locometal_smokebox": {
+            "SCT": 22.5
+        },
+        "railways:purple_locometal_boiler": {
+            "SCT": 99.0
+        },
+        "railways:purple_locometal_end_ladder": {
+            "SCT": 10.125
+        },
+        "railways:purple_locometal_flywheel": {
+            "SCT": 92.545
+        },
+        "railways:purple_locometal_pillar": {
+            "SCT": 20.25
+        },
+        "railways:purple_locometal_rung_ladder": {
+            "SCT": 10.125
+        },
+        "railways:purple_locometal_smokebox": {
+            "SCT": 20.25
+        },
+        "railways:purple_locometal_trapdoor": {
+            "SCT": 22.95
+        },
+        "railways:purple_locometal_vent": {
+            "SCT": 20.25
+        },
+        "railways:purple_plated_locometal": {
+            "SCT": 20.25
+        },
+        "railways:purple_round_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:purple_single_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:purple_slashed_locometal": {
+            "SCT": 20.25
+        },
+        "railways:purple_sliding_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:purple_two_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:purple_wrapped_locometal_smokebox": {
+            "SCT": 21.375
+        },
+        "railways:red_brass_wrapped_locometal": {
+            "SCT": 21.375
+        },
+        "railways:red_brass_wrapped_locometal_boiler": {
+            "SCT": 101.25
+        },
+        "railways:red_copper_wrapped_locometal": {
+            "SCT": 20.625
+        },
+        "railways:red_copper_wrapped_locometal_boiler": {
+            "SCT": 99.75
+        },
+        "railways:red_copper_wrapped_locometal_smokebox": {
+            "SCT": 20.625
+        },
+        "railways:red_flat_riveted_locometal": {
+            "SCT": 20.25
+        },
+        "railways:red_flat_slashed_locometal": {
+            "SCT": 20.25
+        },
+        "railways:red_folding_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:red_four_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:red_hazard_stripes_chevron_on_black": {
+            "SCT": 20.25
+        },
+        "railways:red_hazard_stripes_chevron_on_white": {
+            "SCT": 20.25
+        },
+        "railways:red_hazard_stripes_diagonal_on_black": {
+            "SCT": 20.25
+        },
+        "railways:red_hazard_stripes_diagonal_on_white": {
+            "SCT": 20.25
+        },
+        "railways:red_hinged_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:red_iron_wrapped_locometal": {
+            "SCT": 22.5
+        },
+        "railways:red_iron_wrapped_locometal_boiler": {
+            "SCT": 103.5
+        },
+        "railways:red_iron_wrapped_locometal_smokebox": {
+            "SCT": 22.5
+        },
+        "railways:red_locometal_boiler": {
+            "SCT": 99.0
+        },
+        "railways:red_locometal_end_ladder": {
+            "SCT": 10.125
+        },
+        "railways:red_locometal_flywheel": {
+            "SCT": 92.545
+        },
+        "railways:red_locometal_pillar": {
+            "SCT": 20.25
+        },
+        "railways:red_locometal_rung_ladder": {
+            "SCT": 10.125
+        },
+        "railways:red_locometal_smokebox": {
+            "SCT": 20.25
+        },
+        "railways:red_locometal_trapdoor": {
+            "SCT": 22.95
+        },
+        "railways:red_locometal_vent": {
+            "SCT": 20.25
+        },
+        "railways:red_plated_locometal": {
+            "SCT": 20.25
+        },
+        "railways:red_round_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:red_single_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:red_slashed_locometal": {
+            "SCT": 20.25
+        },
+        "railways:red_sliding_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:red_two_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:red_wrapped_locometal_smokebox": {
+            "SCT": 21.375
+        },
+        "railways:remote_lens": {
+            "SCT": 142.358
+        },
+        "railways:round_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:royal_blue_brass_wrapped_locometal": {
+            "SCT": 21.375
+        },
+        "railways:royal_blue_brass_wrapped_locometal_boiler": {
+            "SCT": 101.25
+        },
+        "railways:royal_blue_copper_wrapped_locometal": {
+            "SCT": 20.625
+        },
+        "railways:royal_blue_copper_wrapped_locometal_boiler": {
+            "SCT": 99.75
+        },
+        "railways:royal_blue_copper_wrapped_locometal_smokebox": {
+            "SCT": 20.625
+        },
+        "railways:royal_blue_flat_riveted_locometal": {
+            "SCT": 20.25
+        },
+        "railways:royal_blue_flat_slashed_locometal": {
+            "SCT": 20.25
+        },
+        "railways:royal_blue_folding_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:royal_blue_four_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:royal_blue_hazard_stripes_chevron_on_black": {
+            "SCT": 20.25
+        },
+        "railways:royal_blue_hazard_stripes_chevron_on_white": {
+            "SCT": 20.25
+        },
+        "railways:royal_blue_hazard_stripes_diagonal_on_black": {
+            "SCT": 20.25
+        },
+        "railways:royal_blue_hazard_stripes_diagonal_on_white": {
+            "SCT": 20.25
+        },
+        "railways:royal_blue_hinged_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:royal_blue_iron_wrapped_locometal": {
+            "SCT": 22.5
+        },
+        "railways:royal_blue_iron_wrapped_locometal_boiler": {
+            "SCT": 103.5
+        },
+        "railways:royal_blue_iron_wrapped_locometal_smokebox": {
+            "SCT": 22.5
+        },
+        "railways:royal_blue_locometal_boiler": {
+            "SCT": 99.0
+        },
+        "railways:royal_blue_locometal_end_ladder": {
+            "SCT": 10.125
+        },
+        "railways:royal_blue_locometal_flywheel": {
+            "SCT": 92.545
+        },
+        "railways:royal_blue_locometal_pillar": {
+            "SCT": 20.25
+        },
+        "railways:royal_blue_locometal_rung_ladder": {
+            "SCT": 10.125
+        },
+        "railways:royal_blue_locometal_smokebox": {
+            "SCT": 20.25
+        },
+        "railways:royal_blue_locometal_trapdoor": {
+            "SCT": 22.95
+        },
+        "railways:royal_blue_locometal_vent": {
+            "SCT": 20.25
+        },
+        "railways:royal_blue_plated_locometal": {
+            "SCT": 20.25
+        },
+        "railways:royal_blue_round_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:royal_blue_single_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:royal_blue_slashed_locometal": {
+            "SCT": 20.25
+        },
+        "railways:royal_blue_sliding_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:royal_blue_two_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:royal_blue_wrapped_locometal_smokebox": {
+            "SCT": 21.375
+        },
+        "railways:scorchia_brass_wrapped_locometal": {
+            "SCT": 21.375
+        },
+        "railways:scorchia_brass_wrapped_locometal_boiler": {
+            "SCT": 101.25
+        },
+        "railways:scorchia_copper_wrapped_locometal": {
+            "SCT": 20.625
+        },
+        "railways:scorchia_copper_wrapped_locometal_boiler": {
+            "SCT": 99.75
+        },
+        "railways:scorchia_copper_wrapped_locometal_smokebox": {
+            "SCT": 20.625
+        },
+        "railways:scorchia_flat_riveted_locometal": {
+            "SCT": 20.25
+        },
+        "railways:scorchia_flat_slashed_locometal": {
+            "SCT": 20.25
+        },
+        "railways:scorchia_folding_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:scorchia_four_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:scorchia_hazard_stripes_chevron_on_black": {
+            "SCT": 20.25
+        },
+        "railways:scorchia_hazard_stripes_chevron_on_white": {
+            "SCT": 20.25
+        },
+        "railways:scorchia_hazard_stripes_diagonal_on_black": {
+            "SCT": 20.25
+        },
+        "railways:scorchia_hazard_stripes_diagonal_on_white": {
+            "SCT": 20.25
+        },
+        "railways:scorchia_hinged_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:scorchia_iron_wrapped_locometal": {
+            "SCT": 22.5
+        },
+        "railways:scorchia_iron_wrapped_locometal_boiler": {
+            "SCT": 103.5
+        },
+        "railways:scorchia_iron_wrapped_locometal_smokebox": {
+            "SCT": 22.5
+        },
+        "railways:scorchia_locometal_boiler": {
+            "SCT": 99.0
+        },
+        "railways:scorchia_locometal_end_ladder": {
+            "SCT": 10.125
+        },
+        "railways:scorchia_locometal_flywheel": {
+            "SCT": 92.545
+        },
+        "railways:scorchia_locometal_pillar": {
+            "SCT": 20.25
+        },
+        "railways:scorchia_locometal_rung_ladder": {
+            "SCT": 10.125
+        },
+        "railways:scorchia_locometal_smokebox": {
+            "SCT": 20.25
+        },
+        "railways:scorchia_locometal_trapdoor": {
+            "SCT": 22.95
+        },
+        "railways:scorchia_locometal_vent": {
+            "SCT": 20.25
+        },
+        "railways:scorchia_plated_locometal": {
+            "SCT": 20.25
+        },
+        "railways:scorchia_round_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:scorchia_single_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:scorchia_slashed_locometal": {
+            "SCT": 20.25
+        },
+        "railways:scorchia_sliding_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:scorchia_two_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:scorchia_wrapped_locometal_smokebox": {
+            "SCT": 21.375
+        },
+        "railways:sea_green_brass_wrapped_locometal": {
+            "SCT": 21.375
+        },
+        "railways:sea_green_brass_wrapped_locometal_boiler": {
+            "SCT": 101.25
+        },
+        "railways:sea_green_copper_wrapped_locometal": {
+            "SCT": 20.625
+        },
+        "railways:sea_green_copper_wrapped_locometal_boiler": {
+            "SCT": 99.75
+        },
+        "railways:sea_green_copper_wrapped_locometal_smokebox": {
+            "SCT": 20.625
+        },
+        "railways:sea_green_flat_riveted_locometal": {
+            "SCT": 20.25
+        },
+        "railways:sea_green_flat_slashed_locometal": {
+            "SCT": 20.25
+        },
+        "railways:sea_green_folding_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:sea_green_four_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:sea_green_hazard_stripes_chevron_on_black": {
+            "SCT": 20.25
+        },
+        "railways:sea_green_hazard_stripes_chevron_on_white": {
+            "SCT": 20.25
+        },
+        "railways:sea_green_hazard_stripes_diagonal_on_black": {
+            "SCT": 20.25
+        },
+        "railways:sea_green_hazard_stripes_diagonal_on_white": {
+            "SCT": 20.25
+        },
+        "railways:sea_green_hinged_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:sea_green_iron_wrapped_locometal": {
+            "SCT": 22.5
+        },
+        "railways:sea_green_iron_wrapped_locometal_boiler": {
+            "SCT": 103.5
+        },
+        "railways:sea_green_iron_wrapped_locometal_smokebox": {
+            "SCT": 22.5
+        },
+        "railways:sea_green_locometal_boiler": {
+            "SCT": 99.0
+        },
+        "railways:sea_green_locometal_end_ladder": {
+            "SCT": 10.125
+        },
+        "railways:sea_green_locometal_flywheel": {
+            "SCT": 92.545
+        },
+        "railways:sea_green_locometal_pillar": {
+            "SCT": 20.25
+        },
+        "railways:sea_green_locometal_rung_ladder": {
+            "SCT": 10.125
+        },
+        "railways:sea_green_locometal_smokebox": {
+            "SCT": 20.25
+        },
+        "railways:sea_green_locometal_trapdoor": {
+            "SCT": 22.95
+        },
+        "railways:sea_green_locometal_vent": {
+            "SCT": 20.25
+        },
+        "railways:sea_green_plated_locometal": {
+            "SCT": 20.25
+        },
+        "railways:sea_green_round_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:sea_green_single_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:sea_green_slashed_locometal": {
+            "SCT": 20.25
+        },
+        "railways:sea_green_sliding_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:sea_green_two_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:sea_green_wrapped_locometal_smokebox": {
+            "SCT": 21.375
+        },
+        "railways:semaphore": {
+            "SCT": 81.979
+        },
+        "railways:single_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:slashed_locometal": {
+            "SCT": 20.25
+        },
+        "railways:sliding_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:small_buffer": {
+            "SCT": 6.828
+        },
+        "railways:smokestack_diesel": {
+            "SCT": 109.867
+        },
+        "railways:track_acacia": {
+            "SCT": 3.896
+        },
+        "railways:track_acacia_narrow": {
+            "SCT": 2.229
+        },
+        "railways:track_acacia_wide": {
+            "SCT": 4.458
+        },
+        "railways:track_bamboo": {
+            "SCT": 3.534
+        },
+        "railways:track_bamboo_narrow": {
+            "SCT": 1.867
+        },
+        "railways:track_bamboo_wide": {
+            "SCT": 3.734
+        },
+        "railways:track_birch": {
+            "SCT": 3.896
+        },
+        "railways:track_birch_narrow": {
+            "SCT": 2.229
+        },
+        "railways:track_birch_wide": {
+            "SCT": 4.458
+        },
+        "railways:track_blackstone": {
+            "SCT": 5.934
+        },
+        "railways:track_blackstone_narrow": {
+            "SCT": 3.017
+        },
+        "railways:track_blackstone_wide": {
+            "SCT": 6.034
+        },
+        "railways:track_cherry": {
+            "SCT": 3.896
+        },
+        "railways:track_cherry_narrow": {
+            "SCT": 2.229
+        },
+        "railways:track_cherry_wide": {
+            "SCT": 4.458
+        },
+        "railways:track_coupler": {
+            "SCT": 64.298
+        },
+        "railways:track_create_andesite_narrow": {
+            "SCT": 1.767
+        },
+        "railways:track_create_andesite_wide": {
+            "SCT": 3.534
+        },
+        "railways:track_crimson": {
+            "SCT": 6.396
+        },
+        "railways:track_crimson_narrow": {
+            "SCT": 3.479
+        },
+        "railways:track_crimson_wide": {
+            "SCT": 6.958
+        },
+        "railways:track_dark_oak": {
+            "SCT": 3.896
+        },
+        "railways:track_dark_oak_narrow": {
+            "SCT": 2.229
+        },
+        "railways:track_dark_oak_wide": {
+            "SCT": 4.458
+        },
+        "railways:track_ender": {
+            "SCT": 3.434
+        },
+        "railways:track_ender_narrow": {
+            "SCT": 1.767
+        },
+        "railways:track_ender_wide": {
+            "SCT": 3.534
+        },
+        "railways:track_jungle": {
+            "SCT": 3.896
+        },
+        "railways:track_jungle_narrow": {
+            "SCT": 2.229
+        },
+        "railways:track_jungle_wide": {
+            "SCT": 4.458
+        },
+        "railways:track_mangrove": {
+            "SCT": 3.896
+        },
+        "railways:track_mangrove_narrow": {
+            "SCT": 2.229
+        },
+        "railways:track_mangrove_wide": {
+            "SCT": 4.458
+        },
+        "railways:track_monorail": {
+            "SCT": 6.07
+        },
+        "railways:track_oak": {
+            "SCT": 3.896
+        },
+        "railways:track_oak_narrow": {
+            "SCT": 2.229
+        },
+        "railways:track_oak_wide": {
+            "SCT": 4.458
+        },
+        "railways:track_phantom": {
+            "SCT": 2.062
+        },
+        "railways:track_spruce": {
+            "SCT": 3.896
+        },
+        "railways:track_spruce_narrow": {
+            "SCT": 2.229
+        },
+        "railways:track_spruce_wide": {
+            "SCT": 4.458
+        },
+        "railways:track_stripped_bamboo": {
+            "SCT": 3.784
+        },
+        "railways:track_stripped_bamboo_narrow": {
+            "SCT": 2.117
+        },
+        "railways:track_stripped_bamboo_wide": {
+            "SCT": 4.234
+        },
+        "railways:track_switch_andesite": {
+            "SCT": 5.478
+        },
+        "railways:track_switch_brass": {
+            "SCT": 64.258
+        },
+        "railways:track_tieless": {
+            "SCT": 3.409
+        },
+        "railways:track_tieless_narrow": {
+            "SCT": 1.742
+        },
+        "railways:track_tieless_wide": {
+            "SCT": 3.484
+        },
+        "railways:track_warped": {
+            "SCT": 6.396
+        },
+        "railways:track_warped_narrow": {
+            "SCT": 3.479
+        },
+        "railways:track_warped_wide": {
+            "SCT": 6.958
+        },
+        "railways:tuff_brass_wrapped_locometal": {
+            "SCT": 21.375
+        },
+        "railways:tuff_brass_wrapped_locometal_boiler": {
+            "SCT": 101.25
+        },
+        "railways:tuff_copper_wrapped_locometal": {
+            "SCT": 20.625
+        },
+        "railways:tuff_copper_wrapped_locometal_boiler": {
+            "SCT": 99.75
+        },
+        "railways:tuff_copper_wrapped_locometal_smokebox": {
+            "SCT": 20.625
+        },
+        "railways:tuff_flat_riveted_locometal": {
+            "SCT": 20.25
+        },
+        "railways:tuff_flat_slashed_locometal": {
+            "SCT": 20.25
+        },
+        "railways:tuff_folding_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:tuff_four_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:tuff_hazard_stripes_chevron_on_black": {
+            "SCT": 20.25
+        },
+        "railways:tuff_hazard_stripes_chevron_on_white": {
+            "SCT": 20.25
+        },
+        "railways:tuff_hazard_stripes_diagonal_on_black": {
+            "SCT": 20.25
+        },
+        "railways:tuff_hazard_stripes_diagonal_on_white": {
+            "SCT": 20.25
+        },
+        "railways:tuff_hinged_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:tuff_iron_wrapped_locometal": {
+            "SCT": 22.5
+        },
+        "railways:tuff_iron_wrapped_locometal_boiler": {
+            "SCT": 103.5
+        },
+        "railways:tuff_iron_wrapped_locometal_smokebox": {
+            "SCT": 22.5
+        },
+        "railways:tuff_locometal_boiler": {
+            "SCT": 99.0
+        },
+        "railways:tuff_locometal_end_ladder": {
+            "SCT": 10.125
+        },
+        "railways:tuff_locometal_flywheel": {
+            "SCT": 92.545
+        },
+        "railways:tuff_locometal_pillar": {
+            "SCT": 20.25
+        },
+        "railways:tuff_locometal_rung_ladder": {
+            "SCT": 10.125
+        },
+        "railways:tuff_locometal_smokebox": {
+            "SCT": 20.25
+        },
+        "railways:tuff_locometal_trapdoor": {
+            "SCT": 22.95
+        },
+        "railways:tuff_locometal_vent": {
+            "SCT": 20.25
+        },
+        "railways:tuff_plated_locometal": {
+            "SCT": 20.25
+        },
+        "railways:tuff_round_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:tuff_single_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:tuff_slashed_locometal": {
+            "SCT": 20.25
+        },
+        "railways:tuff_sliding_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:tuff_two_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:tuff_wrapped_locometal_smokebox": {
+            "SCT": 21.375
+        },
+        "railways:turquoise_brass_wrapped_locometal": {
+            "SCT": 21.375
+        },
+        "railways:turquoise_brass_wrapped_locometal_boiler": {
+            "SCT": 101.25
+        },
+        "railways:turquoise_copper_wrapped_locometal": {
+            "SCT": 20.625
+        },
+        "railways:turquoise_copper_wrapped_locometal_boiler": {
+            "SCT": 99.75
+        },
+        "railways:turquoise_copper_wrapped_locometal_smokebox": {
+            "SCT": 20.625
+        },
+        "railways:turquoise_flat_riveted_locometal": {
+            "SCT": 20.25
+        },
+        "railways:turquoise_flat_slashed_locometal": {
+            "SCT": 20.25
+        },
+        "railways:turquoise_folding_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:turquoise_four_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:turquoise_hazard_stripes_chevron_on_black": {
+            "SCT": 20.25
+        },
+        "railways:turquoise_hazard_stripes_chevron_on_white": {
+            "SCT": 20.25
+        },
+        "railways:turquoise_hazard_stripes_diagonal_on_black": {
+            "SCT": 20.25
+        },
+        "railways:turquoise_hazard_stripes_diagonal_on_white": {
+            "SCT": 20.25
+        },
+        "railways:turquoise_hinged_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:turquoise_iron_wrapped_locometal": {
+            "SCT": 22.5
+        },
+        "railways:turquoise_iron_wrapped_locometal_boiler": {
+            "SCT": 103.5
+        },
+        "railways:turquoise_iron_wrapped_locometal_smokebox": {
+            "SCT": 22.5
+        },
+        "railways:turquoise_locometal_boiler": {
+            "SCT": 99.0
+        },
+        "railways:turquoise_locometal_end_ladder": {
+            "SCT": 10.125
+        },
+        "railways:turquoise_locometal_flywheel": {
+            "SCT": 92.545
+        },
+        "railways:turquoise_locometal_pillar": {
+            "SCT": 20.25
+        },
+        "railways:turquoise_locometal_rung_ladder": {
+            "SCT": 10.125
+        },
+        "railways:turquoise_locometal_smokebox": {
+            "SCT": 20.25
+        },
+        "railways:turquoise_locometal_trapdoor": {
+            "SCT": 22.95
+        },
+        "railways:turquoise_locometal_vent": {
+            "SCT": 20.25
+        },
+        "railways:turquoise_plated_locometal": {
+            "SCT": 20.25
+        },
+        "railways:turquoise_round_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:turquoise_single_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:turquoise_slashed_locometal": {
+            "SCT": 20.25
+        },
+        "railways:turquoise_sliding_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:turquoise_two_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:turquoise_wrapped_locometal_smokebox": {
+            "SCT": 21.375
+        },
+        "railways:two_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:vermilion_brass_wrapped_locometal": {
+            "SCT": 21.375
+        },
+        "railways:vermilion_brass_wrapped_locometal_boiler": {
+            "SCT": 101.25
+        },
+        "railways:vermilion_copper_wrapped_locometal": {
+            "SCT": 20.625
+        },
+        "railways:vermilion_copper_wrapped_locometal_boiler": {
+            "SCT": 99.75
+        },
+        "railways:vermilion_copper_wrapped_locometal_smokebox": {
+            "SCT": 20.625
+        },
+        "railways:vermilion_flat_riveted_locometal": {
+            "SCT": 20.25
+        },
+        "railways:vermilion_flat_slashed_locometal": {
+            "SCT": 20.25
+        },
+        "railways:vermilion_folding_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:vermilion_four_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:vermilion_hazard_stripes_chevron_on_black": {
+            "SCT": 20.25
+        },
+        "railways:vermilion_hazard_stripes_chevron_on_white": {
+            "SCT": 20.25
+        },
+        "railways:vermilion_hazard_stripes_diagonal_on_black": {
+            "SCT": 20.25
+        },
+        "railways:vermilion_hazard_stripes_diagonal_on_white": {
+            "SCT": 20.25
+        },
+        "railways:vermilion_hinged_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:vermilion_iron_wrapped_locometal": {
+            "SCT": 22.5
+        },
+        "railways:vermilion_iron_wrapped_locometal_boiler": {
+            "SCT": 103.5
+        },
+        "railways:vermilion_iron_wrapped_locometal_smokebox": {
+            "SCT": 22.5
+        },
+        "railways:vermilion_locometal_boiler": {
+            "SCT": 99.0
+        },
+        "railways:vermilion_locometal_end_ladder": {
+            "SCT": 10.125
+        },
+        "railways:vermilion_locometal_flywheel": {
+            "SCT": 92.545
+        },
+        "railways:vermilion_locometal_pillar": {
+            "SCT": 20.25
+        },
+        "railways:vermilion_locometal_rung_ladder": {
+            "SCT": 10.125
+        },
+        "railways:vermilion_locometal_smokebox": {
+            "SCT": 20.25
+        },
+        "railways:vermilion_locometal_trapdoor": {
+            "SCT": 22.95
+        },
+        "railways:vermilion_locometal_vent": {
+            "SCT": 20.25
+        },
+        "railways:vermilion_plated_locometal": {
+            "SCT": 20.25
+        },
+        "railways:vermilion_round_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:vermilion_single_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:vermilion_slashed_locometal": {
+            "SCT": 20.25
+        },
+        "railways:vermilion_sliding_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:vermilion_two_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:vermilion_wrapped_locometal_smokebox": {
+            "SCT": 21.375
+        },
+        "railways:white_brass_wrapped_locometal": {
+            "SCT": 21.375
+        },
+        "railways:white_brass_wrapped_locometal_boiler": {
+            "SCT": 101.25
+        },
+        "railways:white_copper_wrapped_locometal": {
+            "SCT": 20.625
+        },
+        "railways:white_copper_wrapped_locometal_boiler": {
+            "SCT": 99.75
+        },
+        "railways:white_copper_wrapped_locometal_smokebox": {
+            "SCT": 20.625
+        },
+        "railways:white_flat_riveted_locometal": {
+            "SCT": 20.25
+        },
+        "railways:white_flat_slashed_locometal": {
+            "SCT": 20.25
+        },
+        "railways:white_folding_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:white_four_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:white_hazard_stripes_chevron_on_black": {
+            "SCT": 20.25
+        },
+        "railways:white_hazard_stripes_chevron_on_white": {
+            "SCT": 20.25
+        },
+        "railways:white_hazard_stripes_diagonal_on_black": {
+            "SCT": 20.25
+        },
+        "railways:white_hazard_stripes_diagonal_on_white": {
+            "SCT": 20.25
+        },
+        "railways:white_hinged_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:white_iron_wrapped_locometal": {
+            "SCT": 22.5
+        },
+        "railways:white_iron_wrapped_locometal_boiler": {
+            "SCT": 103.5
+        },
+        "railways:white_iron_wrapped_locometal_smokebox": {
+            "SCT": 22.5
+        },
+        "railways:white_locometal_boiler": {
+            "SCT": 99.0
+        },
+        "railways:white_locometal_end_ladder": {
+            "SCT": 10.125
+        },
+        "railways:white_locometal_flywheel": {
+            "SCT": 92.545
+        },
+        "railways:white_locometal_pillar": {
+            "SCT": 20.25
+        },
+        "railways:white_locometal_rung_ladder": {
+            "SCT": 10.125
+        },
+        "railways:white_locometal_smokebox": {
+            "SCT": 20.25
+        },
+        "railways:white_locometal_trapdoor": {
+            "SCT": 22.95
+        },
+        "railways:white_locometal_vent": {
+            "SCT": 20.25
+        },
+        "railways:white_plated_locometal": {
+            "SCT": 20.25
+        },
+        "railways:white_round_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:white_single_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:white_slashed_locometal": {
+            "SCT": 20.25
+        },
+        "railways:white_sliding_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:white_two_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:white_wrapped_locometal_smokebox": {
+            "SCT": 21.375
+        },
+        "railways:wrapped_locometal_smokebox": {
+            "SCT": 21.375
+        },
+        "railways:yellow_brass_wrapped_locometal": {
+            "SCT": 21.375
+        },
+        "railways:yellow_brass_wrapped_locometal_boiler": {
+            "SCT": 101.25
+        },
+        "railways:yellow_copper_wrapped_locometal": {
+            "SCT": 20.625
+        },
+        "railways:yellow_copper_wrapped_locometal_boiler": {
+            "SCT": 99.75
+        },
+        "railways:yellow_copper_wrapped_locometal_smokebox": {
+            "SCT": 20.625
+        },
+        "railways:yellow_flat_riveted_locometal": {
+            "SCT": 20.25
+        },
+        "railways:yellow_flat_slashed_locometal": {
+            "SCT": 20.25
+        },
+        "railways:yellow_folding_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:yellow_four_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:yellow_hazard_stripes_chevron_on_black": {
+            "SCT": 20.25
+        },
+        "railways:yellow_hazard_stripes_chevron_on_white": {
+            "SCT": 20.25
+        },
+        "railways:yellow_hazard_stripes_diagonal_on_black": {
+            "SCT": 20.25
+        },
+        "railways:yellow_hazard_stripes_diagonal_on_white": {
+            "SCT": 20.25
+        },
+        "railways:yellow_hinged_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:yellow_iron_wrapped_locometal": {
+            "SCT": 22.5
+        },
+        "railways:yellow_iron_wrapped_locometal_boiler": {
+            "SCT": 103.5
+        },
+        "railways:yellow_iron_wrapped_locometal_smokebox": {
+            "SCT": 22.5
+        },
+        "railways:yellow_locometal_boiler": {
+            "SCT": 99.0
+        },
+        "railways:yellow_locometal_end_ladder": {
+            "SCT": 10.125
+        },
+        "railways:yellow_locometal_flywheel": {
+            "SCT": 92.545
+        },
+        "railways:yellow_locometal_pillar": {
+            "SCT": 20.25
+        },
+        "railways:yellow_locometal_rung_ladder": {
+            "SCT": 10.125
+        },
+        "railways:yellow_locometal_smokebox": {
+            "SCT": 20.25
+        },
+        "railways:yellow_locometal_trapdoor": {
+            "SCT": 22.95
+        },
+        "railways:yellow_locometal_vent": {
+            "SCT": 20.25
+        },
+        "railways:yellow_plated_locometal": {
+            "SCT": 20.25
+        },
+        "railways:yellow_round_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:yellow_single_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:yellow_slashed_locometal": {
+            "SCT": 20.25
+        },
+        "railways:yellow_sliding_locometal_door": {
+            "SCT": 22.05
+        },
+        "railways:yellow_two_pane_locometal_window": {
+            "SCT": 20.45
+        },
+        "railways:yellow_wrapped_locometal_smokebox": {
+            "SCT": 21.375
         },
         "randomium:randomium": {
             "SCT": -1.0
@@ -18776,6 +22223,9 @@
         },
         "sophisticatedbackpacks:restock_upgrade": {
             "SCT": 265.7
+        },
+        "sophisticatedbackpacks:sleeping_upgrade": {
+            "SCT": 132.0
         },
         "sophisticatedbackpacks:smelting_upgrade": {
             "SCT": 271.6

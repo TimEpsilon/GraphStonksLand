@@ -1812,5 +1812,14 @@
 			"tide:mackerel" : 1,
 			"minecraft:water_bucket" : 1
 	}
-}
+},
+  "railways:paint_pitcher" : {
+    "output" : {
+      "#railways:paint_pitcher" : 1
+    },
+    "input" : {
+      "railways:empty_paint_pitcher" : 1,
+      "minecraft:water-fluid1mB" : 1000
+    }
+  }
 }

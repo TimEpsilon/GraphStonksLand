@@ -366,6 +366,17 @@
     "create_hypertube:tube_scanner_unfinished",
     "gtbcs_spell_lib:gsl_test_talent_curio",
     "stonkstimecore:vault",
-    "relics:astral_satchel"
+    "relics:astral_satchel",
+    "hazennstuff:smithing/cosmetic/armor/netherite_battlemage/*",
+    "railways:*incomplete*",
+    "create_frapple:dedicate_your_heart",
+    "create_frapple:frappleman",
+    "create_frapple:leap_of_faith",
+    "farmerscontracts:contract_ticket",
+    "testcoop:black_hood",
+    "sophisticatedbackpacks:sleeping_bag_preview",
+    "crafting-music_disc_maker:golden_album_dyeing_*",
+    "crafting-music_disc_maker:album_dyeing_*",
+    "create:mixing-railways:mixing/palettes/dyeing/*"
   ]
 }

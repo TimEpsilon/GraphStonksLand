@@ -35,3 +35,29 @@ prop.saveOutputs()
 with open('fullGraph-solved.gpickle', 'wb') as f:
     pickle.dump(gc, f, pickle.HIGHEST_PROTOCOL)
 
+## Randomium blacklist
+import json
+
+with open("config/input/items.txt") as f:
+    item = json.load(f)
+with open("sct.json") as f:
+    sct = json.load(f)
+with open("config/input/tags.json") as f:
+    tags = json.load(f)
+
+allItems = set()
+for i in sct["values"].keys():
+    if "#" in i:
+        _ = set(list(tags[i.replace("#","")]))
+        allItems.update(_)
+    else:
+        allItems.add(i)
+
+toremove = {"replace": False, "values" : []}
+for i in sorted(item):
+    if i not in allItems or (i in sct["values"] and sct["values"][i]["SCT"] > 6*3600) :
+        toremove["values"].append({"id": i, "required": False})
+
+with open("blacklist.json","w") as f:
+    json.dump(toremove, f, indent=2)
+
